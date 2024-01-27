@@ -9,5 +9,8 @@
 
 p {
     font-family: 'Times New Roman', Times, serif;
+    word-wrap: break-word;
+    width: 800px;
 }
+
 
