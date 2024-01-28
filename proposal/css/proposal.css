@@ -2,9 +2,14 @@
     text-align: center;
 }
 
+html {
+    background-color: lightgray;
+}
+
 .authors {
     font-style: italic;
     text-align: center;
+    font-family: 'Times New Roman', Times, serif;
 }
 
 h3 {
