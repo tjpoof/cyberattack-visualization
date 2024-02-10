@@ -1,0 +1,29 @@
+
+video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.block { 
+    background: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    bottom: 0;
+    top: 0;
+    width: 100%;
+}
+
+.content {
+    position: fixed;
+    bottom: 0;
+    top: 30%;
+    text-align: center;
+    line-height: 2.5;
+    vertical-align: middle;
+    
+    color: #f1f1f1;
+    width: 100%;
+    padding: 20px;
+}
