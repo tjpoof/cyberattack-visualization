@@ -42,3 +42,7 @@ video {
     color: #f1f1f1;
     width: 100%;
 }
+
+#getStartedBtn {
+    padding: 0.5rem 1.5rem;
+}
