@@ -1,3 +1,22 @@
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    background-color: rgba(#11112100);
+}
+
+#signUpBtn, #loginBtn {
+    float: right;
+    padding: 0.5rem 1.5rem;
+    margin-top: 1.5rem;
+    margin-right: 15.5rem;
+}
+
+#loginBtn {
+    margin-right: 1.5rem;
+}
 
 video {
     position: fixed;
@@ -8,7 +27,7 @@ video {
 }
 
 .block { 
-    background: rgba(0, 0, 0, 0.5);
+    background: rgba(0, 0, 0, 0.6);
     position: fixed;
     bottom: 0;
     top: 0;
@@ -17,13 +36,9 @@ video {
 
 .content {
     position: fixed;
-    bottom: 0;
-    top: 30%;
+    top: 40%;
     text-align: center;
-    line-height: 2.5;
-    vertical-align: middle;
-    
+    line-height: 3.5;
     color: #f1f1f1;
     width: 100%;
-    padding: 20px;
 }
