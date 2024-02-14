@@ -9,6 +9,25 @@ nav {
     background-color: rgba(17,17,33,0);
 }
 
+#main-nav {
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    margin-top: 100px;
+    margin-left: 300px;
+    width: 50%;
+    background-color: rgba(17,17,33,0);
+    height: auto;
+    border-radius: 5px;
+    border-color: black;
+    border-width: .5rem;
+}
+
+.nav-tabs a{
+    outline: invert;
+    box-shadow: none;
+}
+
 #signUpBtn, #loginBtn {
     float: right;
     padding: 0.5rem 1.5rem;
@@ -125,4 +144,6 @@ video {
 #sideList li:hover{
     background-color: #1d1d38;
 }
+
+
 

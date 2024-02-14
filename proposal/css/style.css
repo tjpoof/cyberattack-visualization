@@ -1,24 +1,50 @@
-.title {
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  .container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px 0;
+  }
+  header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+  }
+  header h1 {
+    margin: 0;
+  }
+  nav {
     text-align: center;
-}
-
-html {
-    background-color: lightgray;
-}
-
-.authors {
-    font-style: italic;
+    display: block;
+    flex: auto;
+    background-color: black;
+    color: blue;
+    top: 0;
+  }
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+  }
+  nav a:hover {
+    background-color: #555;
+  }
+  .hero {
+    background-color: #f0f0f0;
     text-align: center;
-    font-family: 'Times New Roman', Times, serif;
-}
-
-h3 {
+    padding: 50px 0;
+  }
+  footer {
+    background-color: #333;
+    color: #fff;
     text-align: center;
-}
-
-p {
-    font-family: 'Times New Roman', Times, serif;
-    word-wrap: break-word;
-    text-align: center;
-}
-
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+  }
+  
