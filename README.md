@@ -37,6 +37,5 @@ To get started with the Cyber Attack Analysis website, follow these steps:
 
 1. Clone the repository: `git clone <repository-url>`
 2. Install dependencies: `npm install`
-3. Set up the database: Configure MongoDB and update the connection settings in the code.
-4. Start the server: `npm start`
-5. Access the website at `http://localhost:3000`
+3. Start the server: `npm start`
+4. Access the website at `http://localhost:3000`
