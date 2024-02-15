@@ -23,16 +23,20 @@
     height: auto;
 }
 
-.topList {
+.topList{
     display: flex;
+    float:left;
     list-style-type: none;
     margin: 0;
     padding: 0;
     overflow: hidden;
 }
 
+.topList:first-child{
+    margin-right: auto;
+}
+
 .topList li {
-    float: left;
     color: white;
     text-align: center;
     padding: 14px 16px;
@@ -45,34 +49,7 @@
 }
 
 /* Side navigation bar */
-.side-nav-wrapper {
-    z-index: 11;
-    height: 100%;
-    background-color:#141427;
-    width: 14rem;
-}
 
-
- .sideList {
-    list-style-type: none;
-    margin: 0;
-    margin-top: 4rem;
-    padding: 0;
-    overflow: hidden;
-}
-
-.sideList li {
-    color: white;
-    text-align: center;
-    padding: 14px 16px;
-    font-size: 150%;
-    line-height: 2.5;
-    font-weight: bold;
-}
-
-.sideList li:hover{
-    background-color: #1d1d38;
-}
 
 /* Nav Tabs Middle */
 
@@ -81,8 +58,7 @@
 }
 
 div .container {
-    position: absolute;
-    top: 10%;
-    left: -10%;
-    
+    position: relative;
+    justify-content: center;
+    top: 150px;
 }
