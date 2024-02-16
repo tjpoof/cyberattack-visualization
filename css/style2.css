@@ -1,6 +1,6 @@
 
 #mainPage {
-    background-color: #191931;
+    background-color: #141526;
     height: 100%;
 }
 
@@ -11,7 +11,7 @@ div.modal-backdrop {
 }
 
 nav.navbar {
-    background-image: linear-gradient(#111121, #191931);
+    background-image: linear-gradient(#111121, #0b0c1b);
 }
 
 div.offcanvas-header, div.offcanvas-body {
@@ -58,7 +58,7 @@ div
 .middle-view {
     position: relative;
     align-content: center;
-    background-color: rgba(49, 47, 47, .3);
+    background-color: rgba(25, 25, 49, .3);
     height:950px;
     margin-top: 4rem;
     margin-left: 10em;
