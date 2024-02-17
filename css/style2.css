@@ -14,10 +14,6 @@ nav.navbar {
     background-image: linear-gradient(#111121, #0b0c1b);
 }
 
-div.offcanvas-header, div.offcanvas-body {
-    background-color: rgba(49, 47, 47, );
-}
-
 .navbar-brand{
     color: #0d6efd;
 }
@@ -55,30 +51,69 @@ div.offcanvas-header, div.offcanvas-body {
     background-color: #1b1b34;
 }
 
+button.navbar-toggler {
+    border-color: #9193a8;
+}
+
+button.navbar-toggler:hover {
+    border-color: #b4b5c4;
+}
+
+button .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(145, 147, 168, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+button .navbar-toggler-icon:hover {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(180, 181, 196, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+
+
+/* Reporting History off-canvas menu */
+
+div.offcanvas-header {
+    background-color: rgba(11, 12, 27, 1);
+}
+
+div.offcanvas-body {
+    background-color: rgba(20, 21, 38, 1);
+}
+
+button.btn-success {
+    background-color: #1cbfff;
+    color: #140c1b;
+    border: #1cbfff;
+}
+
+button.btn-success:hover {
+    background-color: #49cbff;
+    color: #140c1b;
+    border: #49cbff;
+}
+
+
+
 /* Nav Tabs Middle */
 @media (min-width: 1500px){
-.middle-view {
-    position: relative;
-    align-content: center;
-    background-color: rgba(25, 25, 49, .3);
-    height:1300px;
-    margin-top: 4rem;
-    margin-left: 15em;
-    margin-right: 15em;
-    box-shadow: 10px 10px  #121221;
-    overflow:visible;
-}
+    .middle-view {
+        position: relative;
+        align-content: center;
+        background-color: rgba(25, 25, 49, .3);
+        height:1300px;
+        margin-top: 4rem;
+        margin-left: 15em;
+        margin-right: 15em;
+        box-shadow: 10px 10px  #121221;
+        overflow:visible;
+    }
 
-div .container {
-    position: relative;
-    justify-content: center;
-    top: 10rem;
-    margin: auto;
-    
+    div .container {
+        position: relative;
+        justify-content: center;
+        top: 10rem;
+        margin: auto;
+    }
 }
-}
-
-
 
 div .container {
     position: relative;
@@ -92,7 +127,8 @@ div .container {
     width: auto;
     border-width: 1px;
     border-style: solid;
-    border-color: rgb(128, 128, 128);
+    border-color: #9193a8;
+    background-color: #121221;
     color: white;
 }
 
@@ -102,15 +138,53 @@ div .container {
     margin-top: 1rem;
     border-width: 1px;
     border-style: solid;
-    border-color: rgb(128, 128, 128);
+    border-color: #9193a8;
     color: white;
 }
+
+div.nav-tabs {
+    border-color: rgba(0,0,0,0);
+
+    /* for rounded tabs */
+    margin-bottom: 10px;
+    justify-content: center;
+}
+
 
 button.nav-link {
     border-width: 1px;
     border-style: solid;
-    border-color: grey;
+    border-color: #9193a8 !important;
     background-color: #121221;
+    color: #9193a8;
+
+    /* for rounded tabs */
+    border-radius: 20px !important;
+    margin-right: 10px;
+}
+
+button.nav-link:hover {
+    border-width: 1px;
+    border-style: solid;
+    border-color: #b4b5c4 !important;
+    background-color: #121221;
+    color: #b4b5c4;
+}
+
+button.active {
+    border-width: 1px;
+    border-style: solid;
+    border-color: #1cbfff !important;
+    background-color: #121221 !important; 
+    color: #1cbfff !important;
+}
+
+button.active:hover {
+    border-width: 1px;
+    border-style: solid;
+    border-color: #55cfff !important;
+    background-color: #121221 !important; 
+    color: #55cfff !important;
 }
 
 img.arty {
