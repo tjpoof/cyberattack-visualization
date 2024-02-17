@@ -196,3 +196,30 @@ img.arty {
     width: 100%;
     height: auto;
 }
+
+.form-check {
+    position: relative;
+    top: 5px; 
+    left: 10px; 
+}
+
+.range-group {
+    display: flex;
+    flex-direction: row;
+}
+
+.start-range {
+    margin-left:auto;
+}
+
+.end-range {
+    margin-left:auto;
+}
+
+#start-range, #end-range, #date-label {
+    position: relative; 
+    flex: auto;
+    bottom: 10px;
+    width: 140px; /* Adjust the width as needed */
+}
+

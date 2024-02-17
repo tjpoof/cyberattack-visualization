@@ -55,7 +55,6 @@
 
             <button class="nav-link" id="nav-contact-tab" data-bs-toggle="tab" data-bs-target="#nav-report"
               type="button" role="tab" aria-controls="nav-report-tab" aria-selected="false">Report</button>
-
           </div>
         </nav>
 
@@ -64,33 +63,40 @@
             <img class="arty">
             <div class="tab-pane fade show active p-3" id="graph-settings">
               <div class="form-group">
-                <label for="dateRangePicker">Select Date Range:</label>
-                <input type="text" class="form-control" id="dateRangePicker">
-           
-  
-              <div class="form-check">
-                <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
-                <label class="form-check-label" for="flexCheckDefault">
-                  Lorem ipsum
-                </label>
-              </div>
-              <div class="form-check">
-                <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
-                <label class="form-check-label" for="flexCheckDefault">
-                  Lorem ipsum
-                </label>
-              </div>
-              <div class="form-check clearfix">
-                <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
-                <label class="form-check-label" for="flexCheckDefault">
-                  Lorem ipsum
-                </label>
-              </div>
-              <div class="form-check clearfix">
-                <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
-                <label class="form-check-label" for="flexCheckDefault">
-                  Lorem ipsum
-                </label>
+                <div class="range-group">
+                  <div class="end-range">
+                    <label for="end-range" id="date-label">Start Date Range:</label>
+                    <input type="text" class="form-control" id="end-range">
+                  </div>
+                  <div class="start-range">
+                  <label for="start-range" id="date-label">End Date Range:</label>
+                  <input type="text" class="form-control" id="start-range">
+                </div>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
+                  <label class="form-check-label" for="flexCheckDefault">
+                    Lorem ipsum
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
+                  <label class="form-check-label" for="flexCheckDefault">
+                    Lorem ipsum
+                  </label>
+                </div>
+                <div class="form-check clearfix">
+                  <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
+                  <label class="form-check-label" for="flexCheckDefault">
+                    Lorem ipsum
+                  </label>
+                </div>
+                <div class="form-check clearfix">
+                  <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
+                  <label class="form-check-label" for="flexCheckDefault">
+                    Lorem ipsum
+                  </label>
+                </div>
               </div>
             </div>
           </div>
@@ -138,14 +144,19 @@
   <footer>
 
   </footer>
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js" integrity="sha384-cwm9w5S/EicAPi9VeA0D7iJeDLg33MS1nQrYWFc/HTcJkcbnpF4iDrX0RsazErJc" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" integrity="sha384-gtEjrD/SeCtmISkJkNUaaKMoLD0//ElJ19smozuHV6z3Iehds+3Ulb9Bn9Plx0x4" crossorigin="anonymous"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"
+    integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"
+    integrity="sha384-cwm9w5S/EicAPi9VeA0D7iJeDLg33MS1nQrYWFc/HTcJkcbnpF4iDrX0RsazErJc"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+    integrity="sha384-gtEjrD/SeCtmISkJkNUaaKMoLD0//ElJ19smozuHV6z3Iehds+3Ulb9Bn9Plx0x4"
+    crossorigin="anonymous"></script>
   <script src="//cdn.jsdelivr.net/npm/bootstrap-datepicker/dist/js/bootstrap-datepicker.min.js"></script>
 
   <script>
     // Initialize Date Range Picker
-    $('#dateRangePicker').datepicker({
+    $('#start-range', '#end-range').datepicker({
       format: 'mm-dd-yyyy',
       autoclose: true
     });
