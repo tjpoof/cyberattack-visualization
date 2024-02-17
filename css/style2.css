@@ -188,7 +188,7 @@ button.active:hover {
 }
 
 img.arty {
-    content:url(/imgs/arty.jpg);
+    content:url(../imgs/arty.jpg);
     max-width: 100%;
 } 
 
