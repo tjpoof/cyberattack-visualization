@@ -1,3 +1,6 @@
+* {
+    font-family: "Montserrat", sans-serif;
+}
 
 #mainPage {
     background-color: #141526;
@@ -12,6 +15,7 @@ div.modal-backdrop {
 
 nav.navbar {
     background-image: linear-gradient(#111121, #0b0c1b);
+    font-weight: 500;
 }
 
 .navbar-brand{
@@ -71,6 +75,10 @@ button .navbar-toggler-icon:hover {
 
 /* Reporting History off-canvas menu */
 
+h2.offcanvas-title {
+    font-size: 140%;
+}
+
 div.offcanvas-header {
     background-color: rgba(11, 12, 27, 1);
 }
@@ -83,12 +91,14 @@ button.btn-success {
     background-color: #1cbfff;
     color: #140c1b;
     border: #1cbfff;
+    font-weight: 500;
 }
 
 button.btn-success:hover {
     background-color: #49cbff;
     color: #140c1b;
     border: #49cbff;
+    font-weight: 500;
 }
 
 
@@ -144,6 +154,7 @@ div .container {
 
 div.nav-tabs {
     border-color: rgba(0,0,0,0);
+    font-weight: 500;
 
     /* for rounded tabs */
     margin-bottom: 10px;
@@ -220,6 +231,5 @@ img.arty {
     position: relative; 
     flex: auto;
     bottom: 10px;
-    width: 140px; /* Adjust the width as needed */
+    width: 150px; /* Adjust the width as needed */
 }
-

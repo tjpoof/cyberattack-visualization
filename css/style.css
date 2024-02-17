@@ -1,5 +1,13 @@
 /* -------------- Home page stuff -------------- */
 
+* {
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    scroll-behavior: smooth;
+}
+
 .home-nav{
     position: fixed;
     top: 0;
@@ -29,15 +37,13 @@
     box-shadow: none;
 }
 
-#signUpBtn, #loginBtn {
+#aboutUsBtn {
     float: right;
     padding: 0.5rem 1.5rem;
     margin-top: 1.5rem;
     margin-right: 15.5rem;
-}
-
-#loginBtn {
-    margin-right: 1.5rem;
+    border-radius: 20px;
+    font-weight: 500;
 }
 
 video {
@@ -69,19 +75,26 @@ video {
 
 #getStartedBtn {
     padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+#aboutUsBtn:hover, #getStartedBtn:hover {
+    font-weight: 500;
 }
 
 .content h1 {
     font-size: 350%; 
+    font-weight: 500;
 }
 
 .centered {
     position: relative;
-    background-color: rgba(44, 40, 40, 0.7);
+    background-color: rgba(44, 41, 41, 0.7);
     height: 1250px;
     margin-right: 150px;
     margin-left: 150px;
-    top: 100vw;
+    top: 50vw;
     z-index: 100;
 }
 
