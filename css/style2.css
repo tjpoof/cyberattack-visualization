@@ -180,6 +180,22 @@ button.active:hover {
     }
 }
 
+@media (max-width: 600px){
+    .button-group{
+        margin-top: 2em;
+        bottom: 0px;
+        
+        
+    }
+    .report-btn {
+        float: right;
+         
+    }
+    .range-group{
+        flex-direction:column;    
+    }
+}
+
 div .container {
     position: relative;
     justify-content: center;
@@ -205,14 +221,20 @@ div .container {
 #graph-settings {
     display: flex;
     flex-direction: column;
-    height: 15rem;
+    height: auto;
     width: auto;
     margin-top: 1rem;
     border-width: 1px;
     border-style: solid;
     border-color: #9193a8;
     color: white;
-    overflow:scroll;
+    overflow:hidden;
+}
+
+.form-range-grouping {
+    display: flex;
+    flex-direction: row;
+     
 }
 
 img.arty {
@@ -230,8 +252,9 @@ img.arty {
 
 .range-group {
     display: flex;
-    flex-direction: row;
     justify-content: right;
+    left: auto;
+    margin-left:auto; 
 }
 
 .start-range {
@@ -271,12 +294,8 @@ img.arty {
 /* -------------- Raw Data Tab -------------- */
 
 /* -------------- Report butt ;) -------------- */
-.button-group{
-    padding-top: 0px;
-    position: relative;
-    bottom: 20px;
-    
-}
+
 .report-btn {
-    float: right; 
+    float: right;
+     
 }
