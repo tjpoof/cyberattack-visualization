@@ -44,6 +44,15 @@ body {
     margin-right: 15.5rem;
     border-radius: 20px;
     font-weight: 500;
+    background-color: #1cbfff;
+    color: #140c1b;
+    border: #1cbfff;
+}
+
+#aboutUsBtn:hover {
+    background-color: #49cbff;
+    color: #140c1b;
+    border: #49cbff;
 }
 
 video {
@@ -79,7 +88,7 @@ video {
     font-weight: 500;
 }
 
-#aboutUsBtn:hover, #getStartedBtn:hover {
+#getStartedBtn:hover {
     font-weight: 500;
 }
 
@@ -88,14 +97,49 @@ video {
     font-weight: 500;
 }
 
+.content p {
+    font-size: 115%;
+}
+
 .centered {
     position: relative;
-    background-color: rgba(44, 41, 41, 0.7);
+    background-color: rgba(11, 11, 22, 0.9);
+    border-style: solid;
+    border-color: #b4b5c4;
+    border-width: 1px;
     height: 1250px;
     margin-right: 150px;
     margin-left: 150px;
-    top: 50vw;
+    top: 100vw;
     z-index: 100;
+}
+
+.centered h2 {
+    font-weight: 600;
+    font-size: 250%;
+    color: white;
+    text-align: center;
+    padding-top: 2rem;
+    padding-bottom: 1.5rem;
+}
+
+.centered .ourGoal {
+    font-size: 115%;
+    color: white;
+    text-align: center;
+    line-height: 1.8;
+    padding: 0rem 5rem 1rem 5rem;
+}
+
+.centered .contactInfo {
+    font-size: 115%;
+    color: white;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.centered a {
+    color: #49cbff;
 }
 
 .cards {
