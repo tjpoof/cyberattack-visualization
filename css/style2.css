@@ -16,7 +16,7 @@ nav.navbar {
     font-weight: 500;
 }
 
-.navbar-brand{
+.navbar-brand {
     color: #0d6efd;
 }
 
@@ -31,9 +31,9 @@ nav.navbar {
     height: 4em;
 }
 
-.topList{
+.topList {
     display: flex;
-    float:left;
+    float: left;
     list-style-type: none;
     margin-left: 2em;
     padding: 0;
@@ -144,7 +144,7 @@ button.active {
     border-width: 1px;
     border-style: solid;
     border-color: #1cbfff !important;
-    background-color: #121221 !important; 
+    background-color: #121221 !important;
     color: #1cbfff !important;
 }
 
@@ -152,24 +152,24 @@ button.active:hover {
     border-width: 1px;
     border-style: solid;
     border-color: #55cfff !important;
-    background-color: #121221 !important; 
+    background-color: #121221 !important;
     color: #55cfff !important;
 }
 
 
 
 /* -------------- Tab Contents -------------- */
-@media (min-width: 1500px){
+@media (min-width: 1500px) {
     .middle-view {
         position: relative;
         align-content: center;
         background-color: rgba(25, 25, 49, .3);
-        height:1300px;
+        height: 1300px;
         margin-top: 4rem;
         margin-left: 15em;
         margin-right: 15em;
-        box-shadow: 10px 10px  #121221;
-        overflow:visible;
+        box-shadow: 10px 10px #121221;
+        overflow: visible;
     }
 
     div .container {
@@ -184,12 +184,14 @@ div .container {
     position: relative;
     justify-content: center;
     margin: auto;
-    top: 4rem;
+    top: 5rem;
     border: #0b0c1b;
 }
 
 .tab-content {
     width: auto;
+    left: 5rem;
+    right: 5rem;
     border-width: 1px;
     border-style: solid;
     border-color: #9193a8;
@@ -201,6 +203,8 @@ div .container {
 
 /* -------------- Graphs Tab -------------- */
 #graph-settings {
+    display: flex;
+    flex-direction: column;
     height: 15rem;
     width: auto;
     margin-top: 1rem;
@@ -208,23 +212,26 @@ div .container {
     border-style: solid;
     border-color: #9193a8;
     color: white;
+    overflow:scroll;
 }
 
-img.arty { /*prob should change name*/
-    content:url(../imgs/graph.jpeg);/*graph :( no more arty*/
+img.arty {
+    /*prob should change name*/
+    content: url(../imgs/graph2.png);
+    /*graph :( no more arty*/
     max-width: 100%;
-} 
+}
 
 .form-check {
     position: relative;
-    top: 5px; 
-    left: 10px; 
+    top: 5px;
+    left: 10px;
 }
 
 .range-group {
     display: flex;
     flex-direction: row;
-    justify-content: right; 
+    justify-content: right;
 }
 
 .start-range {
@@ -232,14 +239,19 @@ img.arty { /*prob should change name*/
 }
 
 .end-range {
-    margin-left: auto; /*changed this to 25px from auto so they can align center*/
+    margin-left: auto;
+    /*changed this to 25px from auto so they can align center*/
 }
 
-#start-range, #end-range, #date-label{
-    position: relative; 
+#start-range,
+#end-range,
+#date-label {
+    position: relative;
     flex: auto;
+
     bottom: 10px;
-    width: 150px; /* Adjust the width as needed */ 
+    width: 150px;
+    /* Adjust the width as needed */
 }
 
 
@@ -259,8 +271,12 @@ img.arty { /*prob should change name*/
 /* -------------- Raw Data Tab -------------- */
 
 /* -------------- Report butt ;) -------------- */
-
-.report-btn {
+.button-group{
+    padding-top: 0px;
     position: relative;
-    float: right;
+    bottom: 20px;
+    
+}
+.report-btn {
+    float: right; 
 }

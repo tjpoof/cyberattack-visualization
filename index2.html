@@ -6,7 +6,8 @@
   <link href="css/style2.css" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <meta name="author" content="TJ Harrison, James Donlon, Sean Diep">
   <meta name="description" content="project">
@@ -28,20 +29,20 @@
           aria-labelledby="offcanvasDarkNavbarLabel">
           <div class="offcanvas-header">
             <h2 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Reporting History</h5>
-            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
-              aria-label="Close"></button>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                aria-label="Close"></button>
           </div>
           <div class="offcanvas-body">
             <form class="d-flex mt-3" role="search">
               <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
               <!-- some drop down boot strap thing i found prob should style sort so it looks uniform-->
-              <select class="form-select me-2"  type="sort-order" placeholder="Sort" aria-label="Sort">
+              <select class="form-select me-2" type="sort-order" placeholder="Sort" aria-label="Sort">
                 <option value="">Sort</option>
                 <option value="new -> old ">Date: Descending</option>
                 <option value="old -> new">Date: Ascending</option>
               </select>
               <button class="btn btn-success" type="submit">Search</button>
-              
+
             </form>
 
           </div>
@@ -68,7 +69,7 @@
               <button class="nav-link" id="nav-contact-tab" data-bs-toggle="tab" data-bs-target="#nav-report"
               type="button" role="tab" aria-controls="nav-report-tab" aria-selected="false">Report</button>
             -->
-            </div>
+          </div>
         </nav>
 
         <div class="tab-content" id="nav-tabContent">
@@ -112,9 +113,11 @@
                   <input type="text" class="form-control" id="start-range">
                 </div>
               </div>
-              
-                <!-- report button moving? -->
-                <button class="report-btn btn btn-success">Generate Report</button>
+
+              <!-- report button moving? -->
+              <div class="button-group">
+              <button class="report-btn btn btn-success">Generate Report</button>
+            </div>
             </div>
           </div>
 
