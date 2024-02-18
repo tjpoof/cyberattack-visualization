@@ -221,14 +221,14 @@ img.arty {
 }
 
 .start-range {
-    margin-left:auto;
+    margin-left: 25px;
 }
 
 .end-range {
-    margin-left:auto;
+    margin-left: auto;
 }
 
-#start-range, #end-range, #date-label {
+#start-range, #end-range, #date-label{
     position: relative; 
     flex: auto;
     bottom: 10px;
