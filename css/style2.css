@@ -1,3 +1,4 @@
+/* -------------- Main Page -------------- */
 * {
     font-family: "Montserrat", sans-serif;
 }
@@ -7,12 +8,9 @@
     height: 100%;
 }
 
-/* Top navigation bar */
 
-div.modal-backdrop {
-    z-index: 2;
-}
 
+/* -------------- Navbar -------------- */
 nav.navbar {
     background-image: linear-gradient(#111121, #0b0c1b);
     font-weight: 500;
@@ -41,7 +39,6 @@ nav.navbar {
     padding: 0;
     overflow: hidden;
 }
-
 
 .topList li {
     color: white;
@@ -73,7 +70,10 @@ button .navbar-toggler-icon:hover {
 
 
 
-/* Reporting History off-canvas menu */
+/* -------------- Off-canvas menu -------------- */
+div.modal-backdrop {
+    z-index: 2;
+}
 
 h2.offcanvas-title {
     font-size: 140%;
@@ -103,57 +103,9 @@ button.btn-success:hover {
 
 
 
-/* Nav Tabs Middle */
-@media (min-width: 1500px){
-    .middle-view {
-        position: relative;
-        align-content: center;
-        background-color: rgba(25, 25, 49, .3);
-        height:1300px;
-        margin-top: 4rem;
-        margin-left: 15em;
-        margin-right: 15em;
-        box-shadow: 10px 10px  #121221;
-        overflow:visible;
-    }
-
-    div .container {
-        position: relative;
-        justify-content: center;
-        top: 10rem;
-        margin: auto;
-    }
-}
-
-div .container {
-    position: relative;
-    justify-content: center;
-    margin: auto;
-    top: 4rem;
-    border: #0b0c1b;
-}
-
-.tab-content {
-    width: auto;
-    border-width: 1px;
-    border-style: solid;
-    border-color: #9193a8;
-    background-color: #121221;
-    color: white;
-}
-
-#graph-settings {
-    height: 15rem;
-    width: auto;
-    margin-top: 1rem;
-    border-width: 1px;
-    border-style: solid;
-    border-color: #9193a8;
-    color: white;
-}
-
+/* -------------- Nav Tabs -------------- */
 div.nav-tabs {
-    border-color: rgba(0,0,0,0);
+    border-color: rgba(255, 255, 255, 0);
     font-weight: 500;
 
     /* for rounded tabs */
@@ -198,15 +150,64 @@ button.active:hover {
     color: #55cfff !important;
 }
 
+
+
+/* -------------- Tab Contents -------------- */
+@media (min-width: 1500px){
+    .middle-view {
+        position: relative;
+        align-content: center;
+        background-color: rgba(25, 25, 49, .3);
+        height:1300px;
+        margin-top: 4rem;
+        margin-left: 15em;
+        margin-right: 15em;
+        box-shadow: 10px 10px  #121221;
+        overflow:visible;
+    }
+
+    div .container {
+        position: relative;
+        justify-content: center;
+        top: 10rem;
+        margin: auto;
+    }
+}
+
+div .container {
+    position: relative;
+    justify-content: center;
+    margin: auto;
+    top: 4rem;
+    border: #0b0c1b;
+}
+
+.tab-content {
+    width: auto;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #9193a8;
+    background-color: #121221;
+    color: white;
+}
+
+
+
+/* -------------- Graphs Tab -------------- */
+#graph-settings {
+    height: 15rem;
+    width: auto;
+    margin-top: 1rem;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #9193a8;
+    color: white;
+}
+
 img.arty {
     content:url(../imgs/arty.jpg);
     max-width: 100%;
 } 
-
-.heatmap-image img {
-    width: 100%;
-    height: auto;
-}
 
 .form-check {
     position: relative;
@@ -233,3 +234,20 @@ img.arty {
     bottom: 10px;
     width: 150px; /* Adjust the width as needed */
 }
+
+
+
+/* -------------- Heatmap Tab -------------- */
+
+.heatmap-image img {
+    width: 100%;
+    height: auto;
+}
+
+
+
+/* -------------- Raw Data Tab -------------- */
+
+/* -------------- Report Tab -------------- */
+
+
