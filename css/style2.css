@@ -101,6 +101,12 @@ button.btn-success:hover {
     font-weight: 500;
 }
 
+button.btn-success:active {
+    background-color: #49cbff !important;
+    color: #140c1b !important;
+    font-weight: 500 !important;
+}
+
 
 
 /* -------------- Nav Tabs -------------- */
