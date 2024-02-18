@@ -211,7 +211,7 @@ div .container {
 }
 
 img.arty {
-    content:url(../imgs/arty.jpg);
+    content:url(../imgs/graph.jpeg);/*graph :( no more arty*/
     max-width: 100%;
 } 
 
@@ -224,6 +224,8 @@ img.arty {
 .range-group {
     display: flex;
     flex-direction: row;
+    justify-content: center; 
+    align-items: center;
 }
 
 .start-range {
@@ -231,14 +233,14 @@ img.arty {
 }
 
 .end-range {
-    margin-left: auto;
+    margin-left: 25px; /*changed this to 25px from auto so they can align center*/
 }
 
 #start-range, #end-range, #date-label{
     position: relative; 
     flex: auto;
     bottom: 10px;
-    width: 150px; /* Adjust the width as needed */
+    width: 150px; /* Adjust the width as needed */ 
 }
 
 
@@ -254,6 +256,10 @@ img.arty {
 
 /* -------------- Raw Data Tab -------------- */
 
-/* -------------- Report Tab -------------- */
+/* -------------- Report butt ;) -------------- */
 
-
+.report-btn {
+    position: relative;
+    bottom: 15px;
+    left: 290px;
+}
