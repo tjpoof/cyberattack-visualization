@@ -224,8 +224,7 @@ img.arty { /*prob should change name*/
 .range-group {
     display: flex;
     flex-direction: row;
-    justify-content: center; 
-    align-items: center;
+    justify-content: right; 
 }
 
 .start-range {
@@ -233,7 +232,7 @@ img.arty { /*prob should change name*/
 }
 
 .end-range {
-    margin-left: 25px; /*changed this to 25px from auto so they can align center*/
+    margin-left: auto; /*changed this to 25px from auto so they can align center*/
 }
 
 #start-range, #end-range, #date-label{
@@ -245,11 +244,14 @@ img.arty { /*prob should change name*/
 
 
 
+
+
 /* -------------- Heatmap Tab -------------- */
 
 .heatmap-image img {
     width: 100%;
     height: auto;
+    margin-top: 0px !important;
 }
 
 
@@ -260,6 +262,5 @@ img.arty { /*prob should change name*/
 
 .report-btn {
     position: relative;
-    bottom: 15px;
-    left: 290px;
+    float: right;
 }
