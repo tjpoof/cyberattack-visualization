@@ -210,7 +210,7 @@ div .container {
     color: white;
 }
 
-img.arty {
+img.arty { /*prob should change name*/
     content:url(../imgs/graph.jpeg);/*graph :( no more arty*/
     max-width: 100%;
 } 
