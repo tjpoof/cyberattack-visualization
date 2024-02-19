@@ -135,7 +135,7 @@ video {
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 10;
+    width: 30%;
     border: black;
     padding: 10px;
     border-width: thin;
@@ -174,5 +174,10 @@ video {
     .cards {
         flex-wrap: wrap;
         height: 80em;
+    }
+
+    .card1, .card2, .card3 {
+        width: 100%;
+        border: #b4b5c4 solid 1px;
     }
 }
