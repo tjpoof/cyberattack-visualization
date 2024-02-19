@@ -170,6 +170,7 @@ button.active:hover {
         margin-right: 15em;
         box-shadow: 10px 10px #121221;
         overflow: visible;
+        width: auto;
     }
 
     div .container {
@@ -180,7 +181,10 @@ button.active:hover {
     }
 }
 
-@media (max-width: 600px){
+@media (max-width: 1300px){
+    .middle-view {
+        width: auto;
+    }
     .button-group{
         margin-top: 2em;
         bottom: 0px;
@@ -221,15 +225,19 @@ div .container {
 #graph-settings {
     display: flex;
     flex-direction: column;
-    height: auto;
+    height:fit-content;
     width: auto;
     margin-top: 1rem;
     border-width: 1px;
     border-style: solid;
     border-color: #9193a8;
     color: white;
-    overflow:hidden;
+    overflow: scroll;
 }
+
+#graph-settings::-webkit-scrollbar {
+    display: none;
+  }
 
 .form-range-grouping {
     display: flex;
@@ -240,6 +248,13 @@ div .container {
 img.arty {
     /*prob should change name*/
     content: url(../imgs/graph2.png);
+    /*graph :( no more arty*/
+    max-width: 100%;
+}
+
+img.grid-image {
+    /*prob should change name*/
+    content: url(../imgs/grid.png);
     /*graph :( no more arty*/
     max-width: 100%;
 }

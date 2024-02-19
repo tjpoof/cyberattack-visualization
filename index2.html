@@ -21,8 +21,8 @@
         <h1>
           <a class="navbar-brand" href="index.html">About Us</a>
         </h1>
-        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar"
-          aria-controls="offcanvasDarkNavbar">
+        <button class="navbar-toggler" id="top-level-navbar" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-labelledby="top-level-navbar">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
@@ -42,7 +42,6 @@
                 <option value="old -> new">Date: Ascending</option>
               </select>
               <button class="btn btn-success" type="submit">Search</button>
-
             </form>
 
           </div>
@@ -73,35 +72,87 @@
         </nav>
 
         <div class="tab-content" id="nav-tabContent">
-          <div class="tab-pane fade show active p-3" id="nav-graphs" role="tabpanel" aria-labelledby="nav-graphs-tab">
+          <div class="tab-pane fade show active p-3" id="nav-graphs" role="tabpanel">
             <img class="arty" alt="a white bunny facing the camera"><!-- we need to change this leaving it for james-->
             <div class="tab-pane fade show active p-3" id="graph-settings">
               <div class="form-range-grouping">
                 <div class="form-group">
-                  <label for="form-group" id="industries-label">Industries:</label>
-                  <div class="form-check">
-                    <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
-                    <label class="form-check-label" for="flexCheckDefault">
-                      Lorem ipsum
-                    </label>
+                  <h3> Industries: </h3>
+                  <div class="first-6-forms">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="" id="PublicAdministrationCheck">
+                      <label class="form-check-label" for="PublicAdministrationCheck">
+                        Public Administration
+                      </label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="" id="healthCareAndSocialCheck">
+                      <label class="form-check-label" for="healthCareAndSocialCheck">
+                        Health Care and Social
+                      </label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="" id="informationCheck">
+                      <label class="form-check-label" for="informationCheck">
+                        Information
+                      </label>
+                    </div>
+                    <div class="form-check clearfix">
+                      <input class="form-check-input" type="checkbox" value="" id="EducationalCheck">
+                      <label class="form-check-label" for="EducationalCheck">
+                        Educational
+                      </label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="" id="FinanceAndInsuranceCheck">
+                      <label class="form-check-label" for="FinanceAndInsuranceCheck">
+                        Finance & Insurance
+                      </label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="" id="ProfessionalScientificTechCheck">
+                      <label class="form-check-label" for="ProfessionalScientificTechCheck">
+                        Professional, Scientific, and Technical Services
+                      </label>
+                    </div>
                   </div>
-                  <div class="form-check">
-                    <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
-                    <label class="form-check-label" for="flexCheckDefault">
-                      Lorem ipsum
-                    </label>
-                  </div>
-                  <div class="form-check clearfix">
-                    <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
-                    <label class="form-check-label" for="flexCheckDefault">
-                      Lorem ipsum
-                    </label>
-                  </div>
-                  <div class="form-check clearfix">
-                    <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
-                    <label class="form-check-label" for="flexCheckDefault">
-                      Lorem ipsum
-                    </label>
+                  <div class="last-6-forms">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="" id="OtherServicesCheck">
+                      <label class="form-check-label" for="OtherServicesCheck">
+                        Other Services (except Public Administration)
+                      </label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="" id="ManufacturingCheck">
+                      <label class="form-check-label" for="ManufacturingCheck">
+                        Manufacturing
+                      </label>
+                    </div>
+                    <div class="form-check clearfix">
+                      <input class="form-check-input" type="checkbox" value="" id="TransportationAndWarehousingCheck">
+                      <label class="form-check-label" for="TransportationAndWarehousingCheck">
+                        Transportation and Warehousing
+                      </label>
+                    </div>
+                    <div class="form-check clearfix">
+                      <input class="form-check-input" type="checkbox" value="" id="RetailTradeCheck">
+                      <label class="form-check-label" for="RetailTradeCheck">
+                        Retail Trade
+                      </label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="" id="ArtsEntertainmentRecreationCheck">
+                      <label class="form-check-label" for="ArtsEntertainmentRecreationCheck">
+                        Arts, Entertainment, and Recreation
+                      </label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="" id="OtherCheck">
+                      <label class="form-check-label" for="OtherCheck">
+                        Other
+                      </label>
+                    </div>
                   </div>
                 </div>
                 <div class="range-group">
@@ -118,28 +169,22 @@
 
               <!-- report button moving? -->
               <div class="button-group">
-                <button class="report-btn btn btn-success">Generate Report</button>
+                <button class="report-btn btn btn-success" id="generate-report"
+                  aria-labelledby="generate-report">Generate Report</button>
               </div>
             </div>
           </div>
 
-          <div class="tab-pane fade p-3" id="nav-heatmap" role="tabpanel" aria-labelledby="nav-heatmap-tab">
+          <div class="tab-pane fade p-3" id="nav-heatmap" role="navigation" aria-labelledby="nav-heatmap">
             <h2>World Wide Heatmap</h2>
             <div class="heatmap-image">
               <img src="imgs/MAP.png" alt="Placeholder data visulizer">
             </div>
           </div>
 
-          <div class="tab-pane fade p-3" id="nav-raw-data" role="tabpanel" aria-labelledby="nav-raw-data-tab">
-            <h2>Raw Data Set</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere voluptates nostrum vel officiis! Magni
-              animi assumenda numquam exercitationem facilis! Excepturi, doloremque illo. Voluptate, natus molestias?
-              Enim
-              repellendus earum ad sunt!</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere voluptates nostrum vel officiis! Magni
-              animi assumenda numquam exercitationem facilis! Excepturi, doloremque illo. Voluptate, natus molestias?
-              Enim
-              repellendus earum ad sunt!</p>
+          <div class="tab-pane fade p-3" id="nav-raw-data" role="navigation" aria-labelledby="nav-raw-data">
+            <h2>Full Attacks List</h2>
+            <img class="grid-image" alt="table of cyberattacks">
           </div>
 
           <!-- getting rid of this tab content
