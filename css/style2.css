@@ -3,7 +3,7 @@
     font-family: "Montserrat", sans-serif;
 }
 
-#mainPage {
+.bodyPage{
     background-color: #141526;
     height: 100%;
 }
@@ -222,7 +222,7 @@ div .container {
 
 
 /* -------------- Graphs Tab -------------- */
-#graph-settings {
+.tab-pane.lower-pane {
     display: flex;
     flex-direction: column;
     height:fit-content;
@@ -235,7 +235,7 @@ div .container {
     overflow: scroll;
 }
 
-#graph-settings::-webkit-scrollbar {
+.tab-pane.lower-pane::-webkit-scrollbar {
     display: none;
   }
 
@@ -245,10 +245,14 @@ div .container {
      
 }
 
-img.arty {
+img.data-graph {
     /*prob should change name*/
     content: url(../imgs/graph2.png);
     /*graph :( no more arty*/
+    max-width: 100%;
+}
+
+img.arty {
     max-width: 100%;
 }
 

@@ -8,13 +8,14 @@
     integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
     rel="stylesheet">
+  <link rel="icon" type="imgs/7256138" href="/project-data-visualization/imgs/artystare.png">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <meta name="author" content="TJ Harrison, James Donlon, Sean Diep">
   <meta name="description" content="project">
   <title>Data Visualization Project</title>
 </head>
 
-<body id="mainPage">
+<body class="bodyPage">
   <header>
     <nav class="navbar navbar-dark bg-dark fixed-top">
       <div class="container-fluid">
@@ -64,17 +65,15 @@
             <button class="nav-link" id="nav-contact-tab" data-bs-toggle="tab" data-bs-target="#nav-raw-data"
               type="button" role="tab" aria-controls="nav-raw-data" aria-selected="false">Raw Data</button>
 
-            <!--
-              <button class="nav-link" id="nav-contact-tab" data-bs-toggle="tab" data-bs-target="#nav-report"
-              type="button" role="tab" aria-controls="nav-report-tab" aria-selected="false">Report</button>
-            -->
+              <button class="nav-link" id="nav-contact-tab" data-bs-toggle="tab" data-bs-target="#arty"
+              type="button" role="tab" aria-controls="nav-report-tab" aria-selected="false">&#128007</button>
           </div>
         </nav>
 
         <div class="tab-content" id="nav-tabContent">
           <div class="tab-pane fade show active p-3" id="nav-graphs" role="tabpanel">
-            <img class="arty" alt="a white bunny facing the camera"><!-- we need to change this leaving it for james-->
-            <div class="tab-pane fade show active p-3" id="graph-settings">
+            <img class="data-graph" alt="a white bunny facing the camera"><!-- we need to change this leaving it for james-->
+            <div class="tab-pane fade show active p-3 lower-pane" id="graph-settings">
               <div class="form-range-grouping">
                 <div class="form-group">
                   <h3> Industries: </h3>
@@ -187,19 +186,9 @@
             <img class="grid-image" alt="table of cyberattacks">
           </div>
 
-          <!-- getting rid of this tab content
-          <div class="tab-pane fade p-3" id="nav-report" role="tabpanel" aria-labelledby="nav-report-tab">
-            <h2>Reporting</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere voluptates nostrum vel officiis! Magni
-              animi assumenda numquam exercitationem facilis! Excepturi, doloremque illo. Voluptate, natus molestias?
-              Enim
-              repellendus earum ad sunt!</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere voluptates nostrum vel officiis! Magni
-              animi assumenda numquam exercitationem facilis! Excepturi, doloremque illo. Voluptate, natus molestias?
-              Enim
-              repellendus earum ad sunt!</p>
+          <div class="tab-pane fade p-3" id="arty" role="tabpanel" aria-labelledby="nav-bunny-tab">
+            <img src="imgs/artystare.png" alt="bunny smiling at camera" class="arty">
           </div>
-        -->
         </div>
       </div>
 
