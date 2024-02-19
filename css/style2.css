@@ -1,0 +1,320 @@
+/* -------------- Main Page -------------- */
+* {
+    font-family: "Montserrat", sans-serif;
+}
+
+.bodyPage{
+    background-color: #141526;
+    height: 100%;
+}
+
+
+
+/* -------------- Navbar -------------- */
+nav.navbar {
+    background-image: linear-gradient(#111121, #0b0c1b);
+    font-weight: 500;
+}
+
+.navbar-brand {
+    color: #0d6efd;
+}
+
+.top-nav {
+    background-color: #111121;
+    background-image: linear-gradient(#111121, #191931);
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4em;
+}
+
+.topList {
+    display: flex;
+    float: left;
+    list-style-type: none;
+    margin-left: 2em;
+    padding: 0;
+    overflow: hidden;
+}
+
+.topList li {
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    font-size: 150%;
+    font-weight: bold;
+}
+
+.topList li:hover {
+    background-color: #1b1b34;
+}
+
+button.navbar-toggler {
+    border-color: #9193a8;
+}
+
+button.navbar-toggler:hover {
+    border-color: #b4b5c4;
+}
+
+button .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(145, 147, 168, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+button .navbar-toggler-icon:hover {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(180, 181, 196, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+
+
+/* -------------- Off-canvas menu -------------- */
+div.modal-backdrop {
+    z-index: 2;
+}
+
+h2.offcanvas-title {
+    font-size: 140%;
+}
+
+div.offcanvas-header {
+    background-color: rgba(11, 12, 27, 1);
+}
+
+div.offcanvas-body {
+    background-color: rgba(20, 21, 38, 1);
+}
+
+button.btn-success {
+    background-color: #1cbfff;
+    color: #140c1b;
+    border: #1cbfff;
+    font-weight: 500;
+}
+
+button.btn-success:hover {
+    background-color: #49cbff;
+    color: #140c1b;
+    border: #49cbff;
+    font-weight: 500;
+}
+
+button.btn-success:active {
+    background-color: #74d8ff !important;
+    color: #140c1b !important;
+    font-weight: 500 !important;
+}
+
+
+
+/* -------------- Nav Tabs -------------- */
+div.nav-tabs {
+    border-color: rgba(255, 255, 255, 0);
+    font-weight: 500;
+
+    /* for rounded tabs */
+    margin-bottom: 10px;
+    justify-content: center;
+}
+
+
+button.nav-link {
+    border-width: 1px;
+    border-style: solid;
+    border-color: #9193a8 !important;
+    background-color: #121221;
+    color: #9193a8;
+
+    /* for rounded tabs */
+    border-radius: 20px !important;
+    margin-right: 10px;
+}
+
+button.nav-link:hover {
+    border-width: 1px;
+    border-style: solid;
+    border-color: #b4b5c4 !important;
+    background-color: #121221;
+    color: #b4b5c4;
+}
+
+button.active {
+    border-width: 1px;
+    border-style: solid;
+    border-color: #1cbfff !important;
+    background-color: #121221 !important;
+    color: #1cbfff !important;
+}
+
+button.active:hover {
+    border-width: 1px;
+    border-style: solid;
+    border-color: #55cfff !important;
+    background-color: #121221 !important;
+    color: #55cfff !important;
+}
+
+
+
+/* -------------- Tab Contents -------------- */
+@media (min-width: 1500px) {
+    .middle-view {
+        position: relative;
+        align-content: center;
+        background-color: rgba(25, 25, 49, .3);
+        height: 1300px;
+        margin-top: 4rem;
+        margin-left: 15em;
+        margin-right: 15em;
+        box-shadow: 10px 10px #121221;
+        overflow: visible;
+        width: auto;
+    }
+
+    div .container {
+        position: relative;
+        justify-content: center;
+        top: 10rem;
+        margin: auto;
+    }
+}
+
+@media (max-width: 1300px){
+    .middle-view {
+        width: auto;
+    }
+    .button-group{
+        margin-top: 2em;
+        bottom: 0px;
+        
+        
+    }
+    .report-btn {
+        float: right;
+         
+    }
+    .range-group{
+        flex-direction:column;    
+    }
+}
+
+div .container {
+    position: relative;
+    justify-content: center;
+    margin: auto;
+    top: 5rem;
+    border: #0b0c1b;
+}
+
+.tab-content {
+    width: auto;
+    left: 5rem;
+    right: 5rem;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #9193a8;
+    background-color: #121221;
+    color: white;
+}
+
+
+
+/* -------------- Graphs Tab -------------- */
+.tab-pane.lower-pane {
+    display: flex;
+    flex-direction: column;
+    height:fit-content;
+    width: auto;
+    margin-top: 1rem;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #9193a8;
+    color: white;
+    overflow: scroll;
+}
+
+.tab-pane.lower-pane::-webkit-scrollbar {
+    display: none;
+  }
+
+.form-range-grouping {
+    display: flex;
+    flex-direction: row;
+     
+}
+
+img.data-graph {
+    /*prob should change name*/
+    content: url(../imgs/graph2.png);
+    /*graph :( no more arty*/
+    max-width: 100%;
+}
+
+img.arty {
+    max-width: 100%;
+}
+
+img.grid-image {
+    /*prob should change name*/
+    content: url(../imgs/grid.png);
+    /*graph :( no more arty*/
+    max-width: 100%;
+}
+
+.form-check {
+    position: relative;
+    top: 5px;
+    left: 10px;
+}
+
+.range-group {
+    display: flex;
+    justify-content: right;
+    left: auto;
+    margin-left:auto; 
+}
+
+.start-range {
+    margin-left: 25px;
+}
+
+.end-range {
+    margin-left: auto;
+    /*changed this to 25px from auto so they can align center*/
+}
+
+#start-range,
+#end-range,
+#date-label {
+    position: relative;
+    flex: auto;
+
+    bottom: 10px;
+    width: 150px;
+    /* Adjust the width as needed */
+}
+
+
+
+
+
+/* -------------- Heatmap Tab -------------- */
+
+.heatmap-image img {
+    width: 100%;
+    height: auto;
+    margin-top: 0px !important;
+}
+
+
+
+/* -------------- Raw Data Tab -------------- */
+
+/* -------------- Report butt ;) -------------- */
+
+.report-btn {
+    float: right;
+     
+}
