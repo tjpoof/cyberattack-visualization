@@ -17,7 +17,7 @@ body {
     scroll-behavior: smooth;
 }
 
-#aboutUsBtn {
+.home-nav .btn {
     float: right;
     padding: 0.5rem 1.5rem;
     margin-top: 1.5rem;
@@ -29,7 +29,7 @@ body {
     border: #1cbfff;
 }
 
-#aboutUsBtn:hover {
+.home-nav .btn:hover {
     background-color: #49cbff;
     color: #140c1b;
     border: #49cbff;
@@ -75,13 +75,13 @@ video {
     font-size: 115%;
 }
 
-#getStartedBtn {
+.content .btn {
     padding: 0.5rem 1.5rem;
     border-radius: 20px;
     font-weight: 500;
 }
 
-#getStartedBtn:hover {
+.content .btn:hover {
     font-weight: 500;
 }
 
