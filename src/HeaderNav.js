@@ -1,4 +1,6 @@
 import React from 'react';
+import './styles/style2.css'
+import './styles/imgs/graph2.png'
 
 export const HeaderNav = () => {
   return (
