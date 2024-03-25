@@ -1,7 +1,11 @@
 import { HeaderNav } from './HeaderNav.js';
+import { MiddleView } from './MiddleView.js';
 
 export function App(props) {
     return (
-        <HeaderNav/>
+        <body class="bodyPage">
+            <HeaderNav/>
+            <MiddleView/>
+        </body>
     )
   }
