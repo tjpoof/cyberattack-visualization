@@ -52,19 +52,19 @@ nav.navbar {
     background-color: #1b1b34;
 }
 
-button.navbar-toggler {
+Button.navbar-toggler {
     border-color: #9193a8;
 }
 
-button.navbar-toggler:hover {
+Button.navbar-toggler:hover {
     border-color: #b4b5c4;
 }
 
-button .navbar-toggler-icon {
+Button .navbar-toggler-icon {
     background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(145, 147, 168, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
 }
 
-button .navbar-toggler-icon:hover {
+Button .navbar-toggler-icon:hover {
     background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(180, 181, 196, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
 }
 
@@ -87,21 +87,21 @@ div.offcanvas-body {
     background-color: rgba(20, 21, 38, 1);
 }
 
-button.btn-success {
+Button.btn-success {
     background-color: #1cbfff;
     color: #140c1b;
     border: #1cbfff;
     font-weight: 500;
 }
 
-button.btn-success:hover {
+Button.btn-success:hover {
     background-color: #49cbff;
     color: #140c1b;
     border: #49cbff;
     font-weight: 500;
 }
 
-button.btn-success:active {
+Button.btn-success:active {
     background-color: #74d8ff !important;
     color: #140c1b !important;
     font-weight: 500 !important;

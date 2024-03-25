@@ -1,8 +1,14 @@
 import React from 'react';
-import './styles/style2.css'
+import { useState } from 'react';
+import Button from 'react-bootstrap/Button';
+import Offcanvas from 'react-bootstrap/Offcanvas';
 import './styles/imgs/graph2.png'
 
 export const HeaderNav = () => {
+  const [show, setShow] = useState(false);
+  const handleClose = () => setShow(false);
+  const handleShow = () => setShow(true);
+
   return (
     <header>
       <nav className="navbar navbar-dark bg-dark fixed-top">
@@ -10,18 +16,20 @@ export const HeaderNav = () => {
           <h1>
             <a className="navbar-brand" href="index.html">About Us</a>
           </h1>
-          <button className="navbar-toggler" id="top-level-navbar" type="button" data-bs-toggle="offcanvas"
+
+          <Button className="navbar-toggler" id="top-level-navbar" type="button" onClick={handleShow} data-bs-toggle="offcanvas"
             data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-labelledby="top-level-navbar">
             <span className="navbar-toggler-icon"></span>
-          </button>
-          <div className="offcanvas offcanvas-end text-bg-dark" tabIndex="-1" id="offcanvasDarkNavbar"
+          </Button>
+
+          <Offcanvas show={show} onHide={handleClose} placement='end' className="offcanvas offcanvas-end text-bg-dark" tabIndex="-1" id="offcanvasDarkNavbar"
             aria-labelledby="offcanvasDarkNavbarLabel">
-            <div className="offcanvas-header">
-              <h2 className="offcanvas-title" id="offcanvasDarkNavbarLabel">Reporting History</h2>
-              <button type="button" className="btn-close btn-close-white" data-bs-dismiss="offcanvas"
-                aria-label="Close"></button>
-            </div>
-            <div className="offcanvas-body">
+            <Offcanvas.Header className="offcanvas-header">
+              <Offcanvas.Title className="offcanvas-title" id="offcanvasDarkNavbarLabel">Reporting History</Offcanvas.Title>
+              <closeButton type="button" className="btn-close btn-close-white" onClick={handleClose} data-bs-dismiss="offcanvas"
+                aria-label="Close"></closeButton>
+            </Offcanvas.Header>
+            <Offcanvas.Body className="offcanvas-body">
               <form className="d-flex mt-3" role="search">
                 <input className="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
                 <select className="form-select me-2" type="sort-order" placeholder="Sort" aria-label="Sort">
@@ -31,8 +39,8 @@ export const HeaderNav = () => {
                 </select>
                 <button className="btn btn-success" type="submit">Search</button>
               </form>
-            </div>
-          </div>
+            </Offcanvas.Body>
+          </Offcanvas>
         </div>
       </nav>
     </header>

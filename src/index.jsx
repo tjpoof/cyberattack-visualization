@@ -1,7 +1,8 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { App } from './App';
-import './styles/style2.css'
+import './styles/style2.css';
+import 'bootstrap/dist/css/bootstrap.min.css';
 
 
 
