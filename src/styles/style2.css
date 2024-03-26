@@ -113,6 +113,7 @@ Button.btn-success:active {
 div.nav-tabs {
     border-color: rgba(255, 255, 255, 0);
     font-weight: 500;
+    margin-top: 7rem;
 
     /* for rounded tabs */
     margin-bottom: 10px;
@@ -162,9 +163,9 @@ button.active:hover {
 @media (min-width: 1500px) {
     .middle-view {
         position: relative;
-        align-content: center;
+        align-content: start;
         background-color: rgba(25, 25, 49, .3);
-        height: 1300px;
+        height: 110vh;
         margin-top: 4rem;
         margin-left: 15em;
         margin-right: 15em;
@@ -179,6 +180,7 @@ button.active:hover {
         top: 10rem;
         margin: auto;
     }
+
 }
 
 @media (max-width: 1300px){
@@ -202,9 +204,8 @@ button.active:hover {
 
 div .container {
     position: relative;
-    justify-content: center;
     margin: auto;
-    top: 5rem;
+    top: -5em;
     border: #0b0c1b;
 }
 
@@ -252,7 +253,13 @@ img.data-graph {
     max-width: 100%;
 }
 
+img.heat-map {
+    content: url(imgs/MAP.png);
+    max-width: 100%;
+}
+
 img.arty {
+    content: url(imgs/artystare.jpg);
     max-width: 100%;
 }
 
