@@ -2,7 +2,6 @@ import React from 'react';
 import { useState } from 'react';
 import Button from 'react-bootstrap/Button';
 import Offcanvas from 'react-bootstrap/Offcanvas';
-import './styles/imgs/graph2.png'
 
 export const HeaderNav = () => {
   const [show, setShow] = useState(false);
@@ -14,7 +13,7 @@ export const HeaderNav = () => {
       <nav className="navbar navbar-dark bg-dark fixed-top">
         <div className="container-fluid">
           <h1>
-            <a className="navbar-brand" href="index.html">About Us</a>
+            <a className="navbar-brand" href="./index.html">About Us</a>
           </h1>
 
           <Button className="navbar-toggler" id="top-level-navbar" type="button" onClick={handleShow} data-bs-toggle="offcanvas"
