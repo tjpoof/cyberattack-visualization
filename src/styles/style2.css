@@ -113,7 +113,7 @@ Button.btn-success:active {
 div.nav-tabs {
     border-color: rgba(255, 255, 255, 0);
     font-weight: 500;
-    margin-top: 7rem;
+    margin-top: 2rem; /*-- Fixed top white bar --*/
 
     /* for rounded tabs */
     margin-bottom: 10px;
@@ -247,9 +247,7 @@ div .container {
 }
 
 img.data-graph {
-    /*prob should change name*/
     content: url(imgs/graph2.png);
-    /*graph :( no more arty*/
     max-width: 100%;
 }
 
