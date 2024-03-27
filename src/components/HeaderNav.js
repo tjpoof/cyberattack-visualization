@@ -2,7 +2,9 @@ import React from 'react';
 import { useState } from 'react';
 import Button from 'react-bootstrap/Button';
 import Offcanvas from 'react-bootstrap/Offcanvas';
-
+{/*
+import { Link } from 'react-router-dom';
+*/}
 export const HeaderNav = () => {
   const [show, setShow] = useState(false);
   const handleClose = () => setShow(false);
@@ -14,6 +16,9 @@ export const HeaderNav = () => {
         <div className="container-fluid">
           <h1>
             <a className="navbar-brand" href="./index.html">About Us</a>
+            {/*
+            <Link to={"./AboutUs.js"}> About US</Link>
+            */}
           </h1>
 
           <Button className="navbar-toggler" id="top-level-navbar" type="button" onClick={handleShow} data-bs-toggle="offcanvas"
