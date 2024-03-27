@@ -205,7 +205,7 @@ button.active:hover {
 div .container {
     position: relative;
     margin: auto;
-    top: -5em;
+    top: 5em; 
     border: #0b0c1b;
 }
 
@@ -264,9 +264,7 @@ img.arty {
 }
 
 img.grid-image {
-    /*prob should change name*/
     content: url(imgs/grid.png);
-    /*graph :( no more arty*/
     max-width: 100%;
 }
 

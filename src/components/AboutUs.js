@@ -45,8 +45,7 @@ export const AboutUs = () => {
                         <ul>
                             <li>Cybersecurity Major</li>
                             <li>Drifter</li>
-                            <li>:)</li>
-                            <li>Contributed to site layouts and some features</li>
+                            
                         </ul>
                     </div>
                 </div>
