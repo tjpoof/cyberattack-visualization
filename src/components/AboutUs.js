@@ -4,7 +4,7 @@ import video from '../styles/vid/earth_night.mp4';
 export const AboutUs = () => {
 
     return (
-        <body>
+        <body className="aboutBody">
             {/* background stuff, block div exists to make the video darker */}
             <video autoPlay muted loop>
                 <source src={video} type="video/mp4" alt="the earth's surface captured at night from space, showing its rotation" />
