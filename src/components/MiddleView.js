@@ -74,8 +74,8 @@ export const MiddleView = () => {
 
                 <div className="tab-content" id="nav-tabContent">
                     <div className={`tab-pane fade ${activeTab === 'nav-graphs' ? 'show active' : ''}`} id="nav-graphs" role="tabpanel">
-                        <img className="data-graph" alt="Cybersecurity attack linegraph" />
-                        <div className="tab-pane fade show active p-3 lower-pane" id="graph-settings">
+                        <div className="tab-pane fade show active p-3 upper-pane" id="graph-settings">
+                            <img className="data-graph" alt="Cybersecurity attack linegraph" />
                             <div className="tab-pane fade show active p-3 lower-pane" id="graph-settings">
                                 <div className="form-range-grouping">
                                     <div className="form-group">
