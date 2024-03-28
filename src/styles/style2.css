@@ -167,7 +167,7 @@ button.active:hover {
         align-content: start;
         background-color: rgba(25, 25, 49, .3);
         height: 110vh;
-        margin-top: 4rem;
+        margin-top: 1rem;
         margin-left: 15em;
         margin-right: 15em;
         box-shadow: 10px 10px #121221;
@@ -183,9 +183,16 @@ button.active:hover {
     }
 
 }
+@media (max-width: 1499px){
+    .middle-view {
+        height: 120vh;
+        width: auto;
+    }
+}
 
 @media (max-width: 1300px){
     .middle-view {
+        height: 120vh;
         width: auto;
     }
     .button-group{
