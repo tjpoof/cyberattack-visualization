@@ -5,11 +5,11 @@ import { Scripts } from './Scripts.js';
 
 export function HomePage() {
     return (
-        <body class="bodyPage">
+        <div className="bodyPage">
             <HeaderNav />
             <MiddleView />
             <Scripts />
-        </body>
+        </div>
     );
 };
 

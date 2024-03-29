@@ -1,5 +1,6 @@
 import React from 'react';
 import { useState } from 'react';
+import { useTable } from "react-table";
 
 
 export const MiddleView = () => {
