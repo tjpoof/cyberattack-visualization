@@ -65,7 +65,8 @@ export function TableComponent(props) {
         resizable: true,
         sort: true,
         pagination: true,
-        autoWidth: true
+        autoWidth: true,
+        search: true
     });
 
     useEffect(() => {
