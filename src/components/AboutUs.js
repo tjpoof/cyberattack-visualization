@@ -1,13 +1,13 @@
 import React from 'react';
-
+import video from '../styles/vid/earth_night.mp4';
 
 export const AboutUs = () => {
 
     return (
-        <body>
+        <body className="aboutBody">
             {/* background stuff, block div exists to make the video darker */}
             <video autoPlay muted loop>
-                <source src="vid/earth_night.mp4" type="video/mp4" alt="the earth's surface captured at night from space, showing its rotation" />
+                <source src={video} type="video/mp4" alt="the earth's surface captured at night from space, showing its rotation" />
             </video>
             <div className="block"></div>
 
@@ -15,7 +15,7 @@ export const AboutUs = () => {
             <div className="content">
                 <h1>Cyberattack Visualization Tool</h1>
                 <p>We make analyzing cyberattacks easy for all</p>
-                <a href="index2.html"><button className="btn btn-light">Get Started</button></a>
+                <a href="home"><button className="btn btn-light">Get Started</button></a>
                 <a href="#aboutSection"><button className="btn btn-dark">About Us</button></a>
             </div>
 
@@ -45,8 +45,7 @@ export const AboutUs = () => {
                         <ul>
                             <li>Cybersecurity Major</li>
                             <li>Drifter</li>
-                            <li>:)</li>
-                            <li>Contributed to site layouts and some features</li>
+                            
                         </ul>
                     </div>
                 </div>

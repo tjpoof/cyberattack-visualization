@@ -5,7 +5,7 @@ import { Scripts } from './Scripts.js';
 
 export function HomePage() {
     return (
-        <div className="bodyPage">
+        <body className="bodyPage">
             <HeaderNav />
             <MiddleView />
             <Scripts />

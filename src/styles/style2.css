@@ -1,9 +1,10 @@
 /* -------------- Main Page -------------- */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 * {
     font-family: "Montserrat", sans-serif;
 }
 
-.bodyPage{
+.bodyPage {
     background-color: #141526;
     height: 100%;
 }
@@ -52,19 +53,19 @@ nav.navbar {
     background-color: #1b1b34;
 }
 
-Button.navbar-toggler {
+btn.navbar-toggler {
     border-color: #9193a8;
 }
 
-Button.navbar-toggler:hover {
+btn.navbar-toggler:hover {
     border-color: #b4b5c4;
 }
 
-Button .navbar-toggler-icon {
+btn .navbar-toggler-icon {
     background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(145, 147, 168, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
 }
 
-Button .navbar-toggler-icon:hover {
+btn .navbar-toggler-icon:hover {
     background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(180, 181, 196, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
 }
 
@@ -113,7 +114,7 @@ Button.btn-success:active {
 div.nav-tabs {
     border-color: rgba(255, 255, 255, 0);
     font-weight: 500;
-    margin-top: 7rem;
+    margin-top: 2rem; /*-- Fixed top white bar --*/
 
     /* for rounded tabs */
     margin-bottom: 10px;
@@ -165,8 +166,8 @@ button.active:hover {
         position: relative;
         align-content: start;
         background-color: rgba(25, 25, 49, .3);
-        height: 110vh;
-        margin-top: 4rem;
+        height: 135vh;
+        margin-top: 1rem;
         margin-left: 15em;
         margin-right: 15em;
         box-shadow: 10px 10px #121221;
@@ -182,10 +183,16 @@ button.active:hover {
     }
 
 }
+@media (max-width: 1499px){
+    .middle-view {
+        height: 120vh;
+        width: auto;
+    }
+}
 
 @media (max-width: 1300px){
     .middle-view {
-        margin-top: 3rem;
+        height: 140vh;
         width: auto;
         align-content: start;
     }
@@ -205,10 +212,17 @@ button.active:hover {
 
 }
 
+@media (max-width: 600px){
+    .middle-view {
+        height: 150vh;
+        width: auto;
+    }
+}
+
 div .container {
     position: relative;
     margin: auto;
-    top: -5em;
+    top: 5em; 
     border: #0b0c1b;
 }
 
@@ -250,9 +264,7 @@ div .container {
 }
 
 img.data-graph {
-    /*prob should change name*/
     content: url(imgs/graph2.png);
-    /*graph :( no more arty*/
     max-width: 100%;
 }
 
@@ -267,9 +279,7 @@ img.arty {
 }
 
 img.grid-image {
-    /*prob should change name*/
     content: url(imgs/grid.png);
-    /*graph :( no more arty*/
     max-width: 100%;
 }
 
