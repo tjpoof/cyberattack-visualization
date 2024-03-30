@@ -9,7 +9,7 @@ export function HomePage() {
             <HeaderNav />
             <MiddleView />
             <Scripts />
-        </body>
+        </div>
     );
 };
 

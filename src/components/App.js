@@ -5,6 +5,7 @@ import { AboutUs } from './AboutUs.js';
 
 
 export function App(props) {
+    console.log(props.data)
     return (
         <Routes>
             <Route path="/" element={<AboutUs />} />

@@ -194,6 +194,7 @@ button.active:hover {
     .middle-view {
         height: 140vh;
         width: auto;
+        align-content: start;
     }
     .button-group{
         margin-top: 2em;
@@ -208,6 +209,7 @@ button.active:hover {
     .range-group{
         flex-direction:column;    
     }
+
 }
 
 @media (max-width: 600px){
