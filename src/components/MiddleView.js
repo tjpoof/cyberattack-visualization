@@ -1,6 +1,7 @@
 import React from 'react';
 import { useState } from 'react';
 import { useTable } from "react-table";
+import { TableComponent } from './TableComponent';
 
 
 export const MiddleView = () => {
@@ -186,7 +187,12 @@ export const MiddleView = () => {
 
                     <div className={`tab-pane fade ${activeTab === 'nav-raw-data' ? 'show active' : ''}`} id="nav-raw-data" role="tabpanel">
                         <h2>Full Attacks List</h2>
-                        <img className="grid-image" alt="table of cyberattacks" />
+                        {/* <img className="grid-image" alt="table of cyberattacks" /> */}
+                        <div className="tab-pane fade show active p-3 lower-pane" id="graph-settings">
+                        <TableComponent />
+                        </div>
+                        
+                        
                     </div>
 
                     <div className={`tab-pane fade ${activeTab === 'arty' ? 'show active' : ''}`} id="arty" role="tabpanel">
