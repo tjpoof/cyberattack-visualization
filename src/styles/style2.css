@@ -166,15 +166,14 @@ button.active:hover {
 @media (min-width: 1500px) {
     .middle-view {
         position: relative;
-        align-content: start;
         display: flex;
         justify-content: center;
         align-items: center;
         background-color: rgba(25, 25, 49, .3);
         height: 120vh;
         margin-top: 1rem;
-        margin-left: 15em;
-        margin-right: 15em;
+        margin-left: 10em;
+        margin-right: 10em;
         box-shadow: 10px 10px #121221;
         overflow: visible;
         width: auto;
@@ -190,8 +189,18 @@ button.active:hover {
 }
 @media (max-width: 1499px){
     .middle-view {
+        display: flex;
+        flex: auto;
+        align-content: center;
         height: 120vh;
         width: auto;
+    }
+
+    div .container {
+        position: relative;
+        justify-content: center;
+        top: 10rem;
+        margin: auto;
     }
 }
 
@@ -233,8 +242,10 @@ button.active:hover {
 
 div .container {
     position: relative;
-    width: 90%;
-    margin-top: 0px;
+    width: 100%;
+    margin-left: 5rem;
+    margin-right: 5rem;
+    margin-top: -5rem;
     border: #0b0c1b;
 }
 

@@ -58,19 +58,6 @@ export const MiddleView = () => {
                             Raw Data
                         </button>
 
-                        <button
-                            className={`nav-link ${activeTab === 'arty' ? 'active' : ''}`}
-                            onClick={() => handleTabClick('arty')}
-                            id="nav-contact-tab"
-                            data-bs-toggle="tab"
-                            data-bs-target="#arty"
-                            type="button"
-                            role="tab"
-                            aria-controls="nav-report-tab"
-                            aria-selected={activeTab === 'arty' ? 'true' : 'false'}
-                        >
-                            &#128007;
-                        </button>
                     </div>
                 </nav>
 
