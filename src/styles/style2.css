@@ -158,6 +158,11 @@ button.active:hover {
     color: #55cfff !important;
 }
 
+h2 {
+    text-align: center;
+    padding-top: .5em;
+}
+
 
 
 
