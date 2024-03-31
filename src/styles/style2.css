@@ -160,6 +160,8 @@ button.active:hover {
 
 
 
+
+
 /* -------------- Tab Contents -------------- */
 @media (min-width: 1500px) {
     .middle-view {
@@ -219,17 +221,27 @@ button.active:hover {
     }
 }
 
+.gridjs-wrapper {
+    width: 100%;
+    border-collapse: collapse;
+    display: table;
+    table-layout: auto; 
+}
+
 div .container {
     position: relative;
     margin: auto;
+    align-content: start;
     top: 5em; 
     border: #0b0c1b;
 }
 
+
+
 .tab-content {
     width: auto;
-    left: 5rem;
-    right: 5rem;
+    left: 2rem;
+    right: 2rem;
     border-width: 1px;
     border-style: solid;
     border-color: #9193a8;

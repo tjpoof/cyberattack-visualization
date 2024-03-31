@@ -1,73 +1,130 @@
 import { React, useEffect, useRef } from 'react';
 import data from '../data/AttackData.json';
-import { Grid } from 'gridjs';
 import 'gridjs/dist/theme/mermaid.css';
+import { AgGridReact } from 'ag-grid-react';
+import 'ag-grid-community/styles/ag-grid.css';
+import 'ag-grid-community/styles/ag-theme-alpine.css'
+
+export function TableComponent(props) {
+    const rowData = data;
+    const columnDefs = [
+        {
+            headerName: 'Date',
+            field: 'evtDate',
+        },
+        {
+            headerName: 'Location',
+            field: 'country'
+        },
+        {
+            headerName: 'Victim',
+            field: 'organization'
+
+        },
+        {
+            headerName: 'Industry',
+            field: 'industry'
+        },
+        {
+            headerName: 'Actor Location',
+            field: 'actor_country'
+
+        },
+        {
+            headerName: 'Actor',
+            field: 'actor'
+        },
+        {
+            headerName: 'Motive',
+            field: 'motive'
+
+        },
+        {
+            headerName: 'Type',
+            field: 'event_type'
+
+        },
+        {
+            headerName: 'Sub-Type',
+            field: 'event_subtype'
+
+        }
+    ];
+
+    return (
+        <div className='ag-theme-alpine' style={{ height: 500 }}>
+            <AgGridReact
+                rowData={rowData}
+                columnDefs={columnDefs} />
+        </div>
+    )
+}
 
 
+/* 
 export function TableComponent(props) {
     const wrapperRef = useRef(null);
     const grid = new Grid({
         columns: [
             {
-                name: 'actor', 
-                hidden: false
+                headerName: 'actor',
+                },
+            {
+                headerName: 'evtDate',
+                },
+            {
+                headerName: 'actor_type',
+                
             },
             {
-                name: 'evtDate', 
-                hidden: false
+                headerName: 'organization',
+                },
+            {
+                headerName: 'industry_code',
+                
             },
             {
-                name: 'actor_type',
-                hidden: true
-            },    
+                headerName: 'industry',
+                },
             {
-                name: 'organization', 
-                hidden: false
+                headerName: 'motive',
+                
             },
             {
-                name: 'industry_code', 
-                hidden: true
+                headerName: 'event_type',
+                
             },
             {
-                name: 'industry',   
-                hidden: false
+                headerName: 'event_subtype',
+                
             },
             {
-                name: 'motive', 
-                hidden: true
+                headerName: 'description',
+                },
+            {
+                headerName: 'source_url',
+                
             },
             {
-                name: 'event_type', 
-                hidden: true
-            },
+                headerName: 'country',
+                },
             {
-                name: 'event_subtype',  
-                hidden: true
-            },
-            {
-                name: 'description',   
-                hidden: false
-            },
-            {
-                name: 'source_url',  
-                hidden: true
-            },
-            {
-                name: 'country', 
-                hidden: false
-            },
-            {
-                name: 'actor_country',  
-                hidden: false
-            }
-            ],
+                headerName: 'actor_country',
+                }
+        ],
+        className: {
+            td: 'my-custom-td-class',
+            container: 'grid-container',
+            table: 'custom-table-classname'
+        },
         data: data,
-        resizable: true,
-        sort: true,
-        pagination: true,
-        autoWidth: true,
-        search: true
-    });
+        resizable,
+        sort,
+        pagination,
+        autoWidth,
+        search
+    },
+    );
 
     useEffect(() => {
         grid.render(wrapperRef.current);
@@ -77,50 +134,5 @@ export function TableComponent(props) {
         <div ref={wrapperRef} />
     );
 
-}
-
-{/* 
-export function table(props) {
-    const attackData = Reace.useMemo(() => attackData, []);
-    const columns = React.useMemo(() => [
-        {
-            Header: "Date",
-            accessor: "evtDate",
-        },
-        {
-            Header: "Location",
-            accessor: "country",
-        },
-        {
-            Header: "Victim",
-            accessor: "organization",
-        },
-        {
-            Header: "Industry",
-            accessor: "industry",
-        },
-        {
-            Header: "Actor Location",
-            accessor: "actor_country",
-        },
-        {
-            Header: "Actor",
-            accessor: "actor",
-        },
-        {
-            Header: "Motive",
-            accessor: "motive",
-        },
-        {
-            Header: "Type",
-            accessor: "event_type",
-        },
-        {
-            Header: "Sub-Type",
-            accessor: "event_substype",
-        },
-    ]);
-
-
-}
-*/}
+}}
+*/
