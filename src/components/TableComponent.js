@@ -11,42 +11,55 @@ export function TableComponent(props) {
         {
             headerName: 'Date',
             field: 'evtDate',
+            filter: true
         },
         {
             headerName: 'Location',
-            field: 'country'
+            field: 'country',
+            filter: true
         },
         {
             headerName: 'Victim',
-            field: 'organization'
-
+            field: 'organization',
+            filter: true
         },
         {
             headerName: 'Industry',
-            field: 'industry'
+            field: 'industry',
+            filter: true
         },
         {
             headerName: 'Actor Location',
-            field: 'actor_country'
+            field: 'actor_country',
+            filter: true
+
 
         },
         {
             headerName: 'Actor',
-            field: 'actor'
+            field: 'actor',
+            filter: true
+
         },
         {
             headerName: 'Motive',
-            field: 'motive'
+            field: 'motive',
+            filter: true
+
 
         },
         {
             headerName: 'Type',
-            field: 'event_type'
+            field: 'event_type',
+            filter: true
+
 
         },
         {
             headerName: 'Sub-Type',
-            field: 'event_subtype'
+            field: 'event_subtype',
+            filter: true
+
 
         }
     ];
@@ -55,7 +68,10 @@ export function TableComponent(props) {
         <div className='ag-theme-alpine' style={{ height: 500 }}>
             <AgGridReact
                 rowData={rowData}
-                columnDefs={columnDefs} />
+                columnDefs={columnDefs}
+                pagination={true}
+                search
+                />
         </div>
     )
 }

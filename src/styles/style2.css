@@ -167,8 +167,11 @@ button.active:hover {
     .middle-view {
         position: relative;
         align-content: start;
+        display: flex;
+        justify-content: center;
+        align-items: center;
         background-color: rgba(25, 25, 49, .3);
-        height: 135vh;
+        height: 120vh;
         margin-top: 1rem;
         margin-left: 15em;
         margin-right: 15em;
@@ -230,9 +233,8 @@ button.active:hover {
 
 div .container {
     position: relative;
-    margin: auto;
-    align-content: start;
-    top: 5em; 
+    width: 90%;
+    margin-top: 0px;
     border: #0b0c1b;
 }
 
@@ -245,6 +247,7 @@ div .container {
     border-width: 1px;
     border-style: solid;
     border-color: #9193a8;
+    border-radius: 10px;
     background-color: #121221;
     color: white;
 }
@@ -258,9 +261,6 @@ div .container {
     height:fit-content;
     width: auto;
     margin-top: 1rem;
-    border-width: 1px;
-    border-style: solid;
-    border-color: #9193a8;
     color: white;
     overflow: scroll;
 }
