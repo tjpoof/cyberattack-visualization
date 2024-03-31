@@ -65,7 +65,7 @@ export function TableComponent(props) {
     ];
 
     return (
-        <div className='ag-theme-alpine' style={{ height: 500 }}>
+        <div className='ag-theme-alpine-dark' style={{ height: 500 }}>
             <AgGridReact
                 rowData={rowData}
                 columnDefs={columnDefs}

@@ -291,6 +291,22 @@ div .container {
      
 }
 
+.ag-theme-alpine-dark {
+    --ag-header-background-color: #1a1b2e;
+    --ag-background-color: #222335;
+    --ag-odd-row-background-color: #252639;
+    --ag-row-hover-color: #2e2f47;
+    --ag-row-border-color: none;
+    --ag-border-color: #9193a8;
+}
+
+.ag-theme-alpine-dark .ag-menu {
+    background-color: #26273b;
+    --ag-background-color: #202132;
+}
+
+
+
 img.data-graph {
     content: url(imgs/graph2.png);
     max-width: 100%;
