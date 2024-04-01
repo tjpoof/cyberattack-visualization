@@ -5,7 +5,7 @@ import { AgGridReact } from 'ag-grid-react';
 import 'ag-grid-community/styles/ag-grid.css';
 import 'ag-grid-community/styles/ag-theme-alpine.css'
 
-export function TableComponent(props) {
+export function TableComponent() {
     const rowData = data;
     const columnDefs = [
         {
@@ -75,80 +75,3 @@ export function TableComponent(props) {
         </div>
     )
 }
-
-
-/* 
-export function TableComponent(props) {
-    const wrapperRef = useRef(null);
-    const grid = new Grid({
-        columns: [
-            {
-                headerName: 'actor',
-                },
-            {
-                headerName: 'evtDate',
-                },
-            {
-                headerName: 'actor_type',
-                
-            },
-            {
-                headerName: 'organization',
-                },
-            {
-                headerName: 'industry_code',
-                
-            },
-            {
-                headerName: 'industry',
-                },
-            {
-                headerName: 'motive',
-                
-            },
-            {
-                headerName: 'event_type',
-                
-            },
-            {
-                headerName: 'event_subtype',
-                
-            },
-            {
-                headerName: 'description',
-                },
-            {
-                headerName: 'source_url',
-                
-            },
-            {
-                headerName: 'country',
-                },
-            {
-                headerName: 'actor_country',
-                }
-        ],
-        className: {
-            td: 'my-custom-td-class',
-            container: 'grid-container',
-            table: 'custom-table-classname'
-        },
-        data: data,
-        resizable,
-        sort,
-        pagination,
-        autoWidth,
-        search
-    },
-    );
-
-    useEffect(() => {
-        grid.render(wrapperRef.current);
-    });
-
-    return (
-        <div ref={wrapperRef} />
-    );
-
-}}
-*/
