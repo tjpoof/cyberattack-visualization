@@ -90,7 +90,7 @@ video {
     height: auto;
     margin-right: 150px;
     margin-left: 150px;
-    top: 100vw;
+    top: 100vh;
     z-index: 100;
 }
 
@@ -160,7 +160,6 @@ video {
     }
 
     .centered {
-        top: 180vw;
         margin-right: 0px;
         margin-left: 0px;
         border: none;
