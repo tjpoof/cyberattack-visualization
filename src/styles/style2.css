@@ -175,7 +175,7 @@ h2 {
         justify-content: center;
         align-items: center;
         background-color: rgba(25, 25, 49, .3);
-        height: 120vh;
+        height: 150vh;
         margin-top: 1rem;
         margin-left: 10em;
         margin-right: 10em;
@@ -197,7 +197,7 @@ h2 {
         display: flex;
         flex: auto;
         align-content: center;
-        height: 120vh;
+        height: 150vh;
         width: auto;
     }
 
@@ -233,7 +233,7 @@ h2 {
 
 @media (max-width: 600px){
     .middle-view {
-        height: 150vh;
+        height: 180vh;
         width: auto;
     }
 }

@@ -1,6 +1,7 @@
 import React from 'react';
 import { useState } from 'react';
 import { TableComponent } from './TableComponent';
+import { GraphsComponent } from './GraphsComponent';
 
 
 export const MiddleView = () => {
@@ -63,14 +64,18 @@ export const MiddleView = () => {
                 <div className="tab-content" id="nav-tabContent">
                     <div className={`tab-pane fade ${activeTab === 'nav-graphs' ? 'show active' : ''}`} id="nav-graphs" role="tabpanel">
                         <div className="tab-pane fade show active p-3 upper-pane" id="graph-settings">
-                            <img className="data-graph" alt="Cybersecurity attack linegraph" />
+                            <GraphsComponent 
+                                graphType='bar'
+                                
+                            />
+
                             <div className="tab-pane fade show active p-3 lower-pane" id="graph-settings">
                                 <div className="form-range-grouping">
                                     <div className="form-group">
                                         <h3> Industries: </h3>
                                         <div className="first-6-forms">
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="PublicAdministrationCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="publicAdministrationCheck" />
                                                 <label className="form-check-label" htmlFor="PublicAdministrationCheck">
                                                     Public Administration
                                                 </label>
@@ -88,19 +93,19 @@ export const MiddleView = () => {
                                                 </label>
                                             </div>
                                             <div className="form-check clearfix">
-                                                <input className="form-check-input" type="checkbox" value="" id="EducationalCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="educationalCheck" />
                                                 <label className="form-check-label" htmlFor="EducationalCheck">
                                                     Educational
                                                 </label>
                                             </div>
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="FinanceAndInsuranceCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="financeAndInsuranceCheck" />
                                                 <label className="form-check-label" htmlFor="FinanceAndInsuranceCheck">
                                                     Finance & Insurance
                                                 </label>
                                             </div>
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="ProfessionalScientificTechCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="professionalScientificTechCheck" />
                                                 <label className="form-check-label" htmlFor="ProfessionalScientificTechCheck">
                                                     Professional, Scientific, and Technical Services
                                                 </label>
@@ -108,37 +113,37 @@ export const MiddleView = () => {
                                         </div>
                                         <div className="last-6-forms">
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="OtherServicesCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="otherServicesCheck" />
                                                 <label className="form-check-label" htmlFor="OtherServicesCheck">
                                                     Other Services (except Public Administration)
                                                 </label>
                                             </div>
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="ManufacturingCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="manufacturingCheck" />
                                                 <label className="form-check-label" htmlFor="ManufacturingCheck">
                                                     Manufacturing
                                                 </label>
                                             </div>
                                             <div className="form-check clearfix">
-                                                <input className="form-check-input" type="checkbox" value="" id="TransportationAndWarehousingCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="transportationAndWarehousingCheck" />
                                                 <label className="form-check-label" htmlFor="TransportationAndWarehousingCheck">
                                                     Transportation and Warehousing
                                                 </label>
                                             </div>
                                             <div className="form-check clearfix">
-                                                <input className="form-check-input" type="checkbox" value="" id="RetailTradeCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="retailTradeCheck" />
                                                 <label className="form-check-label" htmlFor="RetailTradeCheck">
                                                     Retail Trade
                                                 </label>
                                             </div>
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="ArtsEntertainmentRecreationCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="artsEntertainmentRecreationCheck" />
                                                 <label className="form-check-label" htmlFor="ArtsEntertainmentRecreationCheck">
                                                     Arts, Entertainment, and Recreation
                                                 </label>
                                             </div>
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="OtherCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="otherCheck" />
                                                 <label className="form-check-label" htmlFor="OtherCheck">
                                                     Other
                                                 </label>
@@ -174,14 +179,14 @@ export const MiddleView = () => {
                     <div className={`tab-pane fade ${activeTab === 'nav-raw-data' ? 'show active' : ''}`} id="nav-raw-data" role="tabpanel">
                         <h2>Full Attacks List</h2>
                         <div className="tab-pane fade show active p-3 lower-pane" id="graph-settings">
-                        <TableComponent />
+                            <TableComponent />
                         </div>
-                        
-                        
+
+
                     </div>
 
                     <div className={`tab-pane fade ${activeTab === 'arty' ? 'show active' : ''}`} id="arty" role="tabpanel">
-                    <img className="arty" alt="Cybersecurity attack linegraph" />
+                        <img className="arty" alt="Cybersecurity attack linegraph" />
                     </div>
                 </div>
             </div>
