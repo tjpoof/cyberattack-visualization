@@ -11,6 +11,8 @@ export const MiddleView = () => {
         setActiveTab(tabId);
     };
 
+
+
     return (
         <div className="middle-view">
             <div className="container col-md-7 offset-md-3 middle-content">
@@ -64,9 +66,9 @@ export const MiddleView = () => {
                 <div className="tab-content" id="nav-tabContent">
                     <div className={`tab-pane fade ${activeTab === 'nav-graphs' ? 'show active' : ''}`} id="nav-graphs" role="tabpanel">
                         <div className="tab-pane fade show active p-3 upper-pane" id="graph-settings">
-                            <GraphsComponent 
+                            <GraphsComponent
                                 graphType='bar'
-                                
+
                             />
 
                             <div className="tab-pane fade show active p-3 lower-pane" id="graph-settings">
