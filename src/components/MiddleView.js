@@ -1,4 +1,6 @@
 import React from 'react';
+import Dropdown from 'react-bootstrap/Dropdown';
+import DropdownButton from 'react-bootstrap/DropdownButton';
 import { useState } from 'react';
 import { TableComponent } from './TableComponent';
 import { GraphsComponent } from './GraphsComponent';
@@ -6,6 +8,17 @@ import { GraphsComponent } from './GraphsComponent';
 
 export const MiddleView = () => {
     const [activeTab, setActiveTab] = useState('nav-graphs');
+    const [activeGraph, setActiveGraph] = useState('line');
+    const [checkedState, setCheckedState] = useState(
+        new Array(12).fill(true)
+    );
+
+    const handleOnChange = (checkboxId) => {
+        const updatedCheckedState = checkedState.map((item, index) =>
+            index === checkboxId ? !item : item
+        );
+        setCheckedState(updatedCheckedState);
+    }
 
     const handleTabClick = (tabId) => {
         setActiveTab(tabId);
@@ -64,9 +77,21 @@ export const MiddleView = () => {
                 <div className="tab-content" id="nav-tabContent">
                     <div className={`tab-pane fade ${activeTab === 'nav-graphs' ? 'show active' : ''}`} id="nav-graphs" role="tabpanel">
                         <div className="tab-pane fade show active p-3 upper-pane" id="graph-settings">
-                            <GraphsComponent 
-                                graphType='bar'
-                                
+                            <DropdownButton
+                                id="dropdown-button-dark-example2"
+                                variant="secondary"
+                                title="Graph Type"
+                                className="mt-2"
+                                data-bs-theme="dark"
+                            >
+                                <Dropdown.Item onClick={() => { setActiveGraph('bar') }}>Bar</Dropdown.Item>
+                                <Dropdown.Item onClick={() => { setActiveGraph('line') }}>Line</Dropdown.Item>
+                                <Dropdown.Item>Pie</Dropdown.Item>
+                            </DropdownButton>
+
+                            <GraphsComponent
+                                graphType={activeGraph}
+                                checkedState={checkedState}
                             />
 
                             <div className="tab-pane fade show active p-3 lower-pane" id="graph-settings">
@@ -75,37 +100,37 @@ export const MiddleView = () => {
                                         <h3> Industries: </h3>
                                         <div className="first-6-forms">
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="publicAdministrationCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="publicAdministrationCheck" checked={checkedState[0]} onChange={() => handleOnChange(0)} />
                                                 <label className="form-check-label" htmlFor="PublicAdministrationCheck">
                                                     Public Administration
                                                 </label>
                                             </div>
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="healthCareAndSocialCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="healthCareAndSocialCheck" checked={checkedState[1]} onChange={() => handleOnChange(1)} />
                                                 <label className="form-check-label" htmlFor="healthCareAndSocialCheck">
                                                     Health Care and Social
                                                 </label>
                                             </div>
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="informationCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="informationCheck" checked={checkedState[2]} onChange={() => handleOnChange(2)} />
                                                 <label className="form-check-label" htmlFor="informationCheck">
                                                     Information
                                                 </label>
                                             </div>
                                             <div className="form-check clearfix">
-                                                <input className="form-check-input" type="checkbox" value="" id="educationalCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="educationalCheck" checked={checkedState[3]} onChange={() => handleOnChange(3)} />
                                                 <label className="form-check-label" htmlFor="EducationalCheck">
                                                     Educational
                                                 </label>
                                             </div>
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="financeAndInsuranceCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="financeAndInsuranceCheck" checked={checkedState[4]} onChange={() => handleOnChange(4)} />
                                                 <label className="form-check-label" htmlFor="FinanceAndInsuranceCheck">
                                                     Finance & Insurance
                                                 </label>
                                             </div>
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="professionalScientificTechCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="professionalScientificTechCheck" checked={checkedState[5]} onChange={() => handleOnChange(5)} />
                                                 <label className="form-check-label" htmlFor="ProfessionalScientificTechCheck">
                                                     Professional, Scientific, and Technical Services
                                                 </label>
@@ -113,37 +138,37 @@ export const MiddleView = () => {
                                         </div>
                                         <div className="last-6-forms">
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="otherServicesCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="otherServicesCheck" checked={checkedState[6]} onChange={() => handleOnChange(6)} />
                                                 <label className="form-check-label" htmlFor="OtherServicesCheck">
                                                     Other Services (except Public Administration)
                                                 </label>
                                             </div>
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="manufacturingCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="manufacturingCheck" checked={checkedState[7]} onChange={() => handleOnChange(7)} />
                                                 <label className="form-check-label" htmlFor="ManufacturingCheck">
                                                     Manufacturing
                                                 </label>
                                             </div>
                                             <div className="form-check clearfix">
-                                                <input className="form-check-input" type="checkbox" value="" id="transportationAndWarehousingCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="transportationAndWarehousingCheck" checked={checkedState[8]} onChange={() => handleOnChange(8)} />
                                                 <label className="form-check-label" htmlFor="TransportationAndWarehousingCheck">
                                                     Transportation and Warehousing
                                                 </label>
                                             </div>
                                             <div className="form-check clearfix">
-                                                <input className="form-check-input" type="checkbox" value="" id="retailTradeCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="retailTradeCheck" checked={checkedState[9]} onChange={() => handleOnChange(9)} />
                                                 <label className="form-check-label" htmlFor="RetailTradeCheck">
                                                     Retail Trade
                                                 </label>
                                             </div>
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="artsEntertainmentRecreationCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="artsEntertainmentRecreationCheck" checked={checkedState[10]} onChange={() => handleOnChange(10)} />
                                                 <label className="form-check-label" htmlFor="ArtsEntertainmentRecreationCheck">
                                                     Arts, Entertainment, and Recreation
                                                 </label>
                                             </div>
                                             <div className="form-check">
-                                                <input className="form-check-input" type="checkbox" value="" id="otherCheck" />
+                                                <input className="form-check-input" type="checkbox" value="" id="otherCheck" checked={checkedState[11]} onChange={() => handleOnChange(11)} />
                                                 <label className="form-check-label" htmlFor="OtherCheck">
                                                     Other
                                                 </label>
@@ -173,6 +198,7 @@ export const MiddleView = () => {
 
                     <div className={`tab-pane fade ${activeTab === 'nav-heatmap' ? 'show active' : ''}`} id="nav-heatmap" role="tabpanel">
                         <h2>World Wide Heatmap</h2>
+
                         <img className="heat-map" alt="Cybersecurity attack linegraph" />
                     </div>
 
