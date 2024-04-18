@@ -11,9 +11,10 @@ export const HeaderNav = () => {
     <header>
       <nav className="navbar navbar-dark bg-dark fixed-top">
         <div className="container-fluid">
-          <h1>
-            <a className="navbar-brand" href="/">About Us</a>
-          </h1>
+            <a className="navbar-brand" href="/">
+            <img width="45" alt="" class="d-inline-block align-middle mr-2 argo"/>
+            <span class="font-weight-bold">About Us</span>
+            </a>
 
           <btn className="navbar-toggler" id="top-level-navbar" type="button" onClick={handleShow} data-bs-toggle="offcanvas"
             data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-labelledby="top-level-navbar">
