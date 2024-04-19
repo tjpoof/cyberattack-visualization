@@ -89,7 +89,7 @@ export const MiddleView = () => {
                             >
                                 <Dropdown.Item onClick={() => { setActiveGraph('bar') }}>Bar</Dropdown.Item>
                                 <Dropdown.Item onClick={() => { setActiveGraph('line') }}>Line</Dropdown.Item>
-                                <Dropdown.Item>Pie</Dropdown.Item>
+                                <Dropdown.Item onClick={() => { setActiveGraph('pie') }}>Pie</Dropdown.Item>
                             </DropdownButton>
 
                             <GraphsComponent

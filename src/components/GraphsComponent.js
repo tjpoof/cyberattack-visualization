@@ -1,7 +1,7 @@
 import { React, useEffect, useRef } from 'react';
 import data from '../data/AttackData.json';
 import Chart from 'chart.js/auto';
-import { Bar, Line } from 'react-chartjs-2';
+import { Bar, Line, Pie } from 'react-chartjs-2';
 
 const industries = [
     'Public Administration',
@@ -147,11 +147,65 @@ function BarGraph(checkedState) {
     );
 }
 
-export function GraphsComponent(props) {
-    if (props.graphType === 'bar') {
-        return BarGraph(props.checkedState);   
-        
-    } else if (props.graphType === 'line') {
-        return LineGraph(props.checkedState);    
+
+function PieChart(checkedState) { // Step 2: Create a PieChart function
+    let labels = [];
+    let pieData = [];
+    for (let i = 0; i < 12; i++) {
+        if (checkedState[i]) {
+            labels.push(industries[i]);
+            pieData.push(data.filter((e) => e.industry === industriesJSON[i]).length);
+        }
+    }
+    
+    const options = {
+        responsive: true,
+        plugins: {
+            legend: {
+                position: 'top',
+            },
+            title: {
+                display: true,
+                text: 'Cyberattacks Distribution Across Industries',
+            },
+        },
+    };
+    
+    const dataSet = {
+        labels,
+        datasets: [
+            {
+                label: 'Cyberattacks',
+                data: pieData,
+                backgroundColor: [
+                    'rgba(255, 0, 0, 0.8)',    // Red
+                    'rgba(255, 127, 0, 0.8)', // Orange
+                    'rgba(255, 255, 0, 0.8)', // Yellow
+                    'rgba(0, 255, 0, 0.8)',   // Green
+                    'rgba(0, 0, 255, 0.8)',   // Blue
+                    'rgba(75, 0, 130, 0.8)',  // Indigo
+                    'rgba(148, 0, 211, 0.8)',  // Violet
+                    'rgba(64, 224, 208, 0.8)',// Turquoise
+                    'rgba(255, 105, 180, 0.8)',// Hot Pink
+
+                    
+                ],
+            },
+        ],
+    };
+
+    return (
+        <Pie options={options} data={dataSet} />
+    );
+}
+
+export function GraphsComponent(props) { 
+    switch (props.graphType) {
+        case 'bar':
+            return BarGraph(props.checkedState);
+        case 'line':
+            return LineGraph(props.checkedState);
+        case 'pie': 
+            return PieChart(props.checkedState);
     }
 }
