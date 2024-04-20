@@ -4,7 +4,7 @@ import DropdownButton from 'react-bootstrap/DropdownButton';
 import { useState } from 'react';
 import { TableComponent } from './TableComponent';
 import { GraphsComponent } from './GraphsComponent';
-
+import HeatMapComponent from './HeatMapComponent';
 
 export const MiddleView = () => {
     const [activeTab, setActiveTab] = useState('nav-graphs');
@@ -91,8 +91,8 @@ export const MiddleView = () => {
                                 className="mt-2"
                                 data-bs-theme="dark"
                             >
-                                <Dropdown.Item onClick={() => handleGraphTypeChange('bar', 'Bar')}>Bar</Dropdown.Item>
                                 <Dropdown.Item onClick={() => handleGraphTypeChange('line', 'Line')}>Line</Dropdown.Item>
+                                <Dropdown.Item onClick={() => handleGraphTypeChange('bar', 'Bar')}>Bar</Dropdown.Item>
                                 <Dropdown.Item onClick={() => handleGraphTypeChange('pie', 'Pie')}>Pie</Dropdown.Item>
                             </DropdownButton>
 
@@ -206,7 +206,7 @@ export const MiddleView = () => {
                     <div className={`tab-pane fade ${activeTab === 'nav-heatmap' ? 'show active' : ''}`} id="nav-heatmap" role="tabpanel">
                         <h2>World Wide Heatmap</h2>
 
-                        <img className="heat-map" alt="Cybersecurity attack linegraph" />
+                       <HeatMapComponent/>
                     </div>
 
                     <div className={`tab-pane fade ${activeTab === 'nav-raw-data' ? 'show active' : ''}`} id="nav-raw-data" role="tabpanel">
