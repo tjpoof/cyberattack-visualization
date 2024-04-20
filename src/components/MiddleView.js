@@ -9,6 +9,7 @@ import { GraphsComponent } from './GraphsComponent';
 export const MiddleView = () => {
     const [activeTab, setActiveTab] = useState('nav-graphs');
     const [activeGraph, setActiveGraph] = useState('line');
+    const [graphLabel, setGraphLabel] = useState('Line');
     const [checkedState, setCheckedState] = useState(
         new Array(12).fill(true)
     );
@@ -18,13 +19,16 @@ export const MiddleView = () => {
             index === checkboxId ? !item : item
         );
         setCheckedState(updatedCheckedState);
-    }
+    };
 
     const handleTabClick = (tabId) => {
         setActiveTab(tabId);
     };
 
-
+    const handleGraphTypeChange = (graphType, label) => {
+        setActiveGraph(graphType);
+        setGraphLabel(label);
+    };
 
     return (
         <div className="middle-view">
@@ -83,13 +87,13 @@ export const MiddleView = () => {
                             <DropdownButton
                                 id="dropdown-button-dark-example2"
                                 variant="secondary"
-                                title="Graph Type"
+                                title={graphLabel}
                                 className="mt-2"
                                 data-bs-theme="dark"
                             >
-                                <Dropdown.Item onClick={() => { setActiveGraph('bar') }}>Bar</Dropdown.Item>
-                                <Dropdown.Item onClick={() => { setActiveGraph('line') }}>Line</Dropdown.Item>
-                                <Dropdown.Item onClick={() => { setActiveGraph('pie') }}>Pie</Dropdown.Item>
+                                <Dropdown.Item onClick={() => handleGraphTypeChange('bar', 'Bar')}>Bar</Dropdown.Item>
+                                <Dropdown.Item onClick={() => handleGraphTypeChange('line', 'Line')}>Line</Dropdown.Item>
+                                <Dropdown.Item onClick={() => handleGraphTypeChange('pie', 'Pie')}>Pie</Dropdown.Item>
                             </DropdownButton>
 
                             <GraphsComponent
