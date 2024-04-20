@@ -33,9 +33,7 @@ export const MiddleView = () => {
     };
 
     const handleGenerateReport = () => {
-        // create a new stack item in the reports list
-        // save the current checked state and store it in the stack object
-        // bring user to a new page(?) and show all graphs in a print-ready format
+        // maybe bring user to a new page(?) and show all graphs in a print-ready format
 
         const newReport = (checkedState) => {
             const today = new Date();
