@@ -1,10 +1,11 @@
-import React from 'react';
+import { React, createElement } from 'react';
 import Dropdown from 'react-bootstrap/Dropdown';
 import DropdownButton from 'react-bootstrap/DropdownButton';
 import { useState } from 'react';
 import { TableComponent } from './TableComponent';
 import { GraphsComponent } from './GraphsComponent';
-import HeatMapComponent from './HeatMapComponent';
+import { HeatMapComponent } from './HeatMapComponent';
+import { addToStack } from './HeaderNav';
 
 export const MiddleView = () => {
     const [activeTab, setActiveTab] = useState('nav-graphs');
@@ -13,6 +14,7 @@ export const MiddleView = () => {
     const [checkedState, setCheckedState] = useState(
         new Array(12).fill(true)
     );
+    const [reportLabel, setReportLabel] = useState('Generate Report');
 
     const handleOnChange = (checkboxId) => {
         const updatedCheckedState = checkedState.map((item, index) =>
@@ -28,6 +30,34 @@ export const MiddleView = () => {
     const handleGraphTypeChange = (graphType, label) => {
         setActiveGraph(graphType);
         setGraphLabel(label);
+    };
+
+    const handleGenerateReport = () => {
+        // create a new stack item in the reports list
+        // save the current checked state and store it in the stack object
+        // bring user to a new page(?) and show all graphs in a print-ready format
+
+        const newReport = (checkedState) => {
+            const today = new Date();
+            const dateString = today.toLocaleString();
+
+            return createElement(
+                'button',
+                {
+                    className: "btn btn-secondary", 
+                    onClick: () => setCheckedState(checkedState)
+                },
+                
+                `Generated Report: ${dateString}`
+            )
+        };
+        addToStack(newReport(checkedState));
+
+
+        setReportLabel('Report Saved!');
+        setTimeout(() => {
+            setReportLabel('Generate Report');
+        }, 1500);
     };
 
     return (
@@ -196,7 +226,13 @@ export const MiddleView = () => {
 
                                 {/* report button */}
                                 <div className="button-group">
-                                    <button className="report-btn btn btn-success" id="generate-report" aria-labelledby="generate-report">Generate Report</button>
+                                    <button 
+                                        className="report-btn btn btn-success" 
+                                        id="generate-report" 
+                                        aria-labelledby="generate-report"
+                                        onClick={handleGenerateReport}
+                                            >{reportLabel}
+                                    </button>
                                 </div>
                             </div>
 

@@ -42,7 +42,6 @@ function LineGraph(checkedState) {
             updatedData = updatedData.filter((e) => e.industry !== (industriesJSON[i]));
         }
     }
-    console.log(updatedData);
 
 
     const options = {
@@ -103,8 +102,6 @@ function BarGraph(checkedState) {
     // props will be used to select specific industries based on what's checked & the date range
     // for now the industries are hard-coded
     
-    console.log(checkedState);
-    
     let labels = [];
     let columnData = [];
     for (let i = 0; i < 12; i++) {
@@ -160,6 +157,7 @@ function PieChart(checkedState) { // Step 2: Create a PieChart function
     
     const options = {
         responsive: true,
+        radius: '90%',
         plugins: {
             legend: {
                 position: 'top',
@@ -178,17 +176,18 @@ function PieChart(checkedState) { // Step 2: Create a PieChart function
                 label: 'Cyberattacks',
                 data: pieData,
                 backgroundColor: [
-                    'rgba(255, 0, 0, 0.8)',    // Red
-                    'rgba(255, 127, 0, 0.8)', // Orange
-                    'rgba(255, 255, 0, 0.8)', // Yellow
-                    'rgba(0, 255, 0, 0.8)',   // Green
-                    'rgba(0, 0, 255, 0.8)',   // Blue
-                    'rgba(75, 0, 130, 0.8)',  // Indigo
-                    'rgba(148, 0, 211, 0.8)',  // Violet
-                    'rgba(64, 224, 208, 0.8)',// Turquoise
-                    'rgba(255, 105, 180, 0.8)',// Hot Pink
-
-                    
+                    'rgba(102, 153, 255, 1)',   // Light Blue
+                    'rgba(68, 102, 204, 1)',    // Steel Blue
+                    'rgba(51, 102, 255, 1)',    // Cornflower Blue
+                    'rgba(102, 102, 255, 1)',   // Periwinkle Blue
+                    'rgba(0, 204, 204, 1)',     // Cyan
+                    'rgba(102, 178, 255, 1)',   // Sky Blue
+                    'rgba(0, 153, 204, 1)',     // Azure
+                    'rgba(102, 102, 255, 1)',   // Indigo
+                    'rgba(102, 153, 204, 1)',   // Cerulean Blue
+                    'rgba(153, 204, 255, 1)',   // Baby Blue
+                    'rgba(0, 153, 255, 1)',     // Dodger Blue
+                    'rgba(204, 153, 255, 1)'    // Lavender Blue
                 ],
             },
         ],

@@ -1,10 +1,15 @@
 import React, { useEffect, useRef } from 'react';
 import Chart from 'chart.js/auto';
-import 'chartjs-chart-matrix'; 
+import { MatrixController, MatrixElement } from 'chartjs-chart-matrix'; 
 import data from '../data/AttackData.json'; 
+
 let myChart = null; 
 
-const HeatMapComponent = () => {
+
+
+export function HeatMapComponent() {
+  
+  /*
   const canvasRef = useRef(null);
 
   useEffect(() => {
@@ -74,6 +79,5 @@ const HeatMapComponent = () => {
   }, []);
 
   return <canvas ref={canvasRef} />;
+  */
 };
-
-export default HeatMapComponent;

@@ -1,6 +1,15 @@
 import React from 'react';
 import { useState } from 'react';
 import Offcanvas from 'react-bootstrap/Offcanvas';
+import Stack from '@mui/material/Stack';
+import Divider from '@mui/material/Divider';
+
+let reportButtons = [];
+
+export function addToStack(newReport) {
+  // add a button to stack, storing the checkedState inside
+  reportButtons.push(newReport);
+}
 
 export const HeaderNav = () => {
   const [show, setShow] = useState(false);
@@ -38,6 +47,14 @@ export const HeaderNav = () => {
                 </select>
                 <button className="btn btn-success" type="submit">Search</button>
               </form>
+
+              <Stack 
+                spacing={1}
+                divider={<Divider orientation="horizontal" flexItem />}
+              >
+                {reportButtons}
+              </Stack>
+
             </Offcanvas.Body>
           </Offcanvas>
         </div>
