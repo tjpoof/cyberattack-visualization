@@ -231,6 +231,13 @@ export const MiddleView = () => {
                                         onClick={handleGenerateReport}
                                             >{reportLabel}
                                     </button>
+                                    <button 
+                                        className="reset-btn btn btn-success" 
+                                        id="reset-selection" 
+                                        aria-labelledby="generate-report"
+                                        onClick={handleGenerateReport}
+                                            >{reportLabel}
+                                    </button>
                                 </div>
                             </div>
 

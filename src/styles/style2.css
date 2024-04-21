@@ -124,7 +124,7 @@ form.d-flex.mt-3 {
 div.nav-tabs {
     border-color: rgba(255, 255, 255, 0);
     font-weight: 500;
-    margin-top: 2rem; /*-- Fixed top white bar --*/
+    margin-top: .5rem; /*-- Fixed top white bar --*/
 
     /* for rounded tabs */
     margin-bottom: 10px;
@@ -192,6 +192,10 @@ h2 {
         box-shadow: 10px 10px #121221;
         overflow: visible;
         width: auto;
+    }
+
+    div.nav-tabs {
+        margin-top: -.5rem; /*-- Fixed top white bar --*/
     }
 
     div .container {
@@ -383,7 +387,10 @@ img.grid-image {
 /* -------------- Raw Data Tab -------------- */
 
 /* -------------- Report butt ;) -------------- */
-
+.reset-btn {
+    float: right;
+    margin-right: 1rem;
+}
 .report-btn {
     float: right;
      
