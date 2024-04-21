@@ -33,15 +33,15 @@ const industriesJSON = [
     'Undetermined',
 ];
 
-const years = ['2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023'];
+const years = ['2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022'];
 
 function LineGraph(checkedState) {
-    let updatedData = data;
-    for (let i = 0; i < 12; i++) {
-        if (!checkedState[i]) {
-            updatedData = updatedData.filter((e) => e.industry !== (industriesJSON[i]));
-        }
-    }
+    let updatedData = [...data];
+    updatedData = updatedData.filter((e) => {
+        return checkedState[industriesJSON.indexOf(e.industry)]; 
+    });
+
+    console.log(updatedData);
 
 
     const options = {
@@ -58,7 +58,7 @@ function LineGraph(checkedState) {
         },
     };
 
-    const labels = ['2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023'];
+    const labels = ['2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022'];
 
     const data2014 = updatedData.filter((e) => e.evtDate.includes("2014"));
     const data2015 = updatedData.filter((e) => e.evtDate.includes("2015"));
@@ -158,6 +158,8 @@ function PieChart(checkedState) { // Step 2: Create a PieChart function
     const options = {
         responsive: true,
         radius: '90%',
+        maintainAspectRatio: 'true',
+        aspectRatio: '1',
         plugins: {
             legend: {
                 position: 'top',
