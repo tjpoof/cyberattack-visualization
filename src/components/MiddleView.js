@@ -132,7 +132,7 @@ export const MiddleView = () => {
 
                             <div className="tab-pane fade show active p-3 lower-pane" id="graph-settings">
                                 <div className="form-range-grouping">
-                                    <FormGroup checkedState = { checkedState } onChange = {handleOnChange} />
+                                    <FormGroup checkedState = { checkedState } setCheckedState = {setCheckedState} handleOnChange = { handleOnChange }/>
                                     <div className="range-group">
                                         <div className="end-range">
                                             <label htmlFor="end-range" id="date-label">Start Date Range:</label>

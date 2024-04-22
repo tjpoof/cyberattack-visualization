@@ -1,7 +1,9 @@
 import { React, useEffect, useRef } from 'react';
 import data from '../data/AttackData.json';
 
-export function FormGroup({checkedState, handleOnChange}) {
+export function FormGroup({checkedState, setCheckedState, handleOnChange}) {
+
+
 return (
     <div className="form-group">
         <div className="industry-div">
