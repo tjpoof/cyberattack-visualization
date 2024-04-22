@@ -400,3 +400,44 @@ img.grid-image {
     float: right;
      
 }
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+}
+
+.industry-div{
+    display: flex;
+    direction: row;
+    height: 2rem;
+}
+
+.hover-help {
+    padding: 10px;
+    position: relative;
+    float:right;
+}
+
+.last-6-forms{
+    padding-bottom: 1rem;
+}
+
+.bi{
+    width: 1em;
+    color: white;
+}
+
+.help-info {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #791515;
+    border: 1px solid #ccc;
+    padding: 10px;
+    z-index: 1;
+}
+
+.hover-help:hover .help-info {
+    display: block;
+}

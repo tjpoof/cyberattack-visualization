@@ -5,7 +5,7 @@ import { AgGridReact } from 'ag-grid-react';
 import 'ag-grid-community/styles/ag-grid.css';
 import 'ag-grid-community/styles/ag-theme-alpine.css'
 
-export function TableComponent() {
+export function TableComponent(props) {
     const rowData = data;
     const columnDefs = [
         {
