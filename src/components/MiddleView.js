@@ -7,6 +7,7 @@ import { FormGroup } from './TabComponent.jsx';
 import { GraphsComponent } from './GraphsComponent';
 import { HeatMapComponent } from './HeatMapComponent';
 import { addToStack } from './HeaderNav';
+import { NavTab } from '../NavTabs';
 
 export const MiddleView = () => {
     const [activeTab, setActiveTab] = useState('nav-graphs');
@@ -62,52 +63,7 @@ export const MiddleView = () => {
     return (
         <div className="middle-view">
             <div className="container col-md-7 offset-md-3 middle-content">
-                <nav>
-                    <div className="nav nav-tabs" id="nav-tab" role="tablist">
-                        <button
-                            className={`nav-link ${activeTab === 'nav-graphs' ? 'active' : ''}`}
-                            onClick={() => handleTabClick('nav-graphs')}
-                            id="nav-home-tab"
-                            data-bs-toggle="tab"
-                            data-bs-target="#nav-graphs"
-                            type="button"
-                            role="tab"
-                            aria-controls="nav-graphs"
-                            aria-selected={activeTab === 'nav-graphs' ? 'true' : 'false'}
-                        >
-                            Graphs
-                        </button>
-
-                        <button
-                            className={`nav-link ${activeTab === 'nav-heatmap' ? 'active' : ''}`}
-                            onClick={() => handleTabClick('nav-heatmap')}
-                            id="nav-profile-tab"
-                            data-bs-toggle="tab"
-                            data-bs-target="#nav-heatmap"
-                            type="button"
-                            role="tab"
-                            aria-controls="nav-heatmap"
-                            aria-selected={activeTab === 'nav-heatmap' ? 'true' : 'false'}
-                        >
-                            Heatmap
-                        </button>
-
-                        <button
-                            className={`nav-link ${activeTab === 'nav-raw-data' ? 'active' : ''}`}
-                            onClick={() => handleTabClick('nav-raw-data')}
-                            id="nav-contact-tab"
-                            data-bs-toggle="tab"
-                            data-bs-target="#nav-raw-data"
-                            type="button"
-                            role="tab"
-                            aria-controls="nav-raw-data"
-                            aria-selected={activeTab === 'nav-raw-data' ? 'true' : 'false'}
-                        >
-                            Raw Data
-                        </button>
-
-                    </div>
-                </nav>
+                <NavTab handleTabClick = {handleTabClick} activeTab = {activeTab}/>
 
                 <div className="tab-content" id="nav-tabContent">
                     <div className={`tab-pane fade ${activeTab === 'nav-graphs' ? 'show active' : ''}`} id="nav-graphs" role="tabpanel">
