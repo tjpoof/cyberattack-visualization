@@ -60,6 +60,10 @@ export const MiddleView = () => {
         }, 1500);
     };
 
+    const handleResetCheckedState = () => {
+        setCheckedState(new Array(12).fill(true));
+    };
+
     return (
         <div className="middle-view">
             <div className="container col-md-7 offset-md-3 middle-content">
@@ -114,8 +118,8 @@ export const MiddleView = () => {
                                         className="reset-btn btn btn-success"
                                         id="reset-selection"
                                         aria-labelledby="generate-report"
-                                        onClick={handleGenerateReport}
-                                    >{reportLabel}
+                                        onClick={handleResetCheckedState}
+                                    >Reset
                                     </button>
                                 </div>
                             </div>
