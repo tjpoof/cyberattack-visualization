@@ -20,7 +20,7 @@ export const MiddleView = () => {
     );
     const [reportLabel, setReportLabel] = useState('Generate Report');
     const [startDate, setStartDate] = useState(new Date('January 1, 2014'));
-    const [endDate, setEndDate] = useState(new Date());
+    const [endDate, setEndDate] = useState(new Date('January 1, 2023'));
 
     const handleOnChange = (checkboxId) => {
         const updatedCheckedState = checkedState.map((item, index) =>
@@ -41,7 +41,7 @@ export const MiddleView = () => {
     const handleGenerateReport = () => {
         // maybe bring user to a new page(?) and show all graphs in a print-ready format
 
-        const newReport = (checkedState) => {
+        const newReport = (checkedState, startDate, endDate) => {
             const today = new Date();
             const dateString = today.toLocaleString();
 
@@ -49,13 +49,17 @@ export const MiddleView = () => {
                 'button',
                 {
                     className: "btn btn-secondary",
-                    onClick: () => setCheckedState(checkedState)
+                    onClick: () => {
+                        setCheckedState(checkedState);
+                        setStartDate(startDate);
+                        setEndDate(endDate);
+                    }
                 },
 
                 `Generated Report: ${dateString}`
             )
         };
-        addToStack(newReport(checkedState));
+        addToStack(newReport(checkedState, startDate, endDate));
 
 
         setReportLabel('Report Saved!');
@@ -65,15 +69,19 @@ export const MiddleView = () => {
     };
 
     const handleReset = () => {
-        setCheckedState(new Array(12).fill(true));
+        setCheckedState(new Array(12).fill(false));
         setStartDate(new Date('January 1, 2014'));
-        setEndDate(new Date());
+        setEndDate(new Date('January 1, 2023'));
+    };
+
+    const handleSelectAll = () => {
+        setCheckedState(new Array(12).fill(true));
     };
 
     return (
         <div className="middle-view">
             <div className="container col-md-7 offset-md-3 middle-content">
-                <NavTab handleTabClick = {handleTabClick} activeTab = {activeTab}/>
+                <NavTab handleTabClick={handleTabClick} activeTab={activeTab} />
 
                 <div className="tab-content" id="nav-tabContent">
                     <div className={`tab-pane fade ${activeTab === 'nav-graphs' ? 'show active' : ''}`} id="nav-graphs" role="tabpanel">
@@ -100,15 +108,31 @@ export const MiddleView = () => {
 
                             <div className="tab-pane fade show active p-3 lower-pane" id="graph-settings">
                                 <div className="form-range-grouping">
-                                    <FormGroup checkedState = { checkedState } setCheckedState = {setCheckedState} handleOnChange = { handleOnChange }/>
+                                    <FormGroup checkedState={checkedState} setCheckedState={setCheckedState} handleOnChange={handleOnChange} />
                                     <div className="range-group">
                                         <div className="end-range">
                                             <label htmlFor="end-range" id="date-label">Start Date Range:</label>
-                                            <DatePicker selected={startDate} onChange={(date) => setStartDate(date)} className="form-control" id="start-range"/>
+                                            <DatePicker
+                                                selected={startDate}
+                                                onChange={(date) => setStartDate(date)}
+                                                dateFormat="MM/yyyy"
+                                                showMonthYearPicker
+                                                className="form-control"
+                                                id="start-range"
+                                            />
+
                                         </div>
                                         <div className="start-range">
                                             <label htmlFor="start-range" id="date-label">End Date Range:</label>
-                                            <DatePicker selected={endDate} onChange={(date) => setEndDate(date)} className="form-control" id="end-range"/>
+                                            <DatePicker
+                                                selected={endDate}
+                                                onChange={(date) => setEndDate(date)}
+                                                dateFormat="MM/yyyy"
+                                                showMonthYearPicker
+                                                className="form-control"
+                                                id="start-range"
+                                            />
+
                                         </div>
                                     </div>
                                 </div>
@@ -128,6 +152,12 @@ export const MiddleView = () => {
                                         aria-labelledby="generate-report"
                                         onClick={handleReset}
                                     >Reset
+                                    </button>
+                                    <button
+                                        className="select-all-btn btn btn-success"
+                                        id="select-all"
+                                        onClick={handleSelectAll}
+                                    >Select All
                                     </button>
                                 </div>
                             </div>
