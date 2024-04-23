@@ -369,6 +369,7 @@ img.grid-image {
 #date-label {
     position: relative;
     flex: auto;
+    display: block;
 
     bottom: 10px;
     width: 150px;

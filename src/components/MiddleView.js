@@ -1,6 +1,8 @@
 import { React, createElement } from 'react';
 import Dropdown from 'react-bootstrap/Dropdown';
 import DropdownButton from 'react-bootstrap/DropdownButton';
+import DatePicker from 'react-datepicker';
+import "react-datepicker/dist/react-datepicker.css";
 import { useState } from 'react';
 import { TableComponent } from './TableComponent';
 import { FormGroup } from './TabComponent.jsx';
@@ -17,6 +19,8 @@ export const MiddleView = () => {
         new Array(12).fill(true)
     );
     const [reportLabel, setReportLabel] = useState('Generate Report');
+    const [startDate, setStartDate] = useState(new Date('January 1, 2014'));
+    const [endDate, setEndDate] = useState(new Date());
 
     const handleOnChange = (checkboxId) => {
         const updatedCheckedState = checkedState.map((item, index) =>
@@ -60,8 +64,10 @@ export const MiddleView = () => {
         }, 1500);
     };
 
-    const handleResetCheckedState = () => {
+    const handleReset = () => {
         setCheckedState(new Array(12).fill(true));
+        setStartDate(new Date('January 1, 2014'));
+        setEndDate(new Date());
     };
 
     return (
@@ -88,6 +94,8 @@ export const MiddleView = () => {
                             <GraphsComponent
                                 graphType={activeGraph}
                                 checkedState={checkedState}
+                                startDate={startDate}
+                                endDate={endDate}
                             />
 
                             <div className="tab-pane fade show active p-3 lower-pane" id="graph-settings">
@@ -96,11 +104,11 @@ export const MiddleView = () => {
                                     <div className="range-group">
                                         <div className="end-range">
                                             <label htmlFor="end-range" id="date-label">Start Date Range:</label>
-                                            <input type="text" className="form-control" id="end-range" />
+                                            <DatePicker selected={startDate} onChange={(date) => setStartDate(date)} className="form-control" id="start-range"/>
                                         </div>
                                         <div className="start-range">
                                             <label htmlFor="start-range" id="date-label">End Date Range:</label>
-                                            <input type="text" className="form-control" id="start-range" />
+                                            <DatePicker selected={endDate} onChange={(date) => setEndDate(date)} className="form-control" id="end-range"/>
                                         </div>
                                     </div>
                                 </div>
@@ -118,7 +126,7 @@ export const MiddleView = () => {
                                         className="reset-btn btn btn-success"
                                         id="reset-selection"
                                         aria-labelledby="generate-report"
-                                        onClick={handleResetCheckedState}
+                                        onClick={handleReset}
                                     >Reset
                                     </button>
                                 </div>

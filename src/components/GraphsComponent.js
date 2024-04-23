@@ -35,7 +35,12 @@ const industriesJSON = [
 
 const years = ['2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022'];
 
-function LineGraph(checkedState) {
+function LineGraph(checkedState, startDate, endDate) {
+    const startMonth = startDate.getMonth() + 1;
+    const startYear = startDate.getFullYear();
+    const endMonth = endDate.getMonth() + 1;
+    const endYear = endDate.getFullYear();
+
     let updatedData = [...data];
     
     updatedData = updatedData.filter((e) => {
@@ -60,6 +65,18 @@ function LineGraph(checkedState) {
     };
 
     const labels = ['2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022'];
+    //const labels = [];
+
+    /*const dataSelectedYears = updatedData.filter((e) => {
+        const currDate = e.evtDate; // "2023 Jan"
+        const currYear = parseInt(currDate.substring(0,4));
+        const currMonth = currDate.substring(5);
+        if ((currYear >= startYear) && (currYear <= endYear) && !labels.includes(currYear)) {
+            labels.push(currDate.substring(0,4));
+        }
+        
+        return ((currYear >= startYear));
+    });*/
 
     const data2014 = updatedData.filter((e) => e.evtDate.includes("2014"));
     const data2015 = updatedData.filter((e) => e.evtDate.includes("2015"));
@@ -88,6 +105,7 @@ function LineGraph(checkedState) {
                     data2021.length,
                     data2022.length,
                     data2023.length,
+
                 ],
                 borderColor: 'rgba(28, 191, 255, 0.8)',
                 backgroundColor: 'rgba(28, 191, 255, 0.8)',
@@ -206,7 +224,7 @@ export function GraphsComponent(props) {
         case 'bar':
             return BarGraph(props.checkedState);
         case 'line':
-            return LineGraph(props.checkedState);
+            return LineGraph(props.checkedState, props.startDate, props.endDate);
         case 'pie': 
             return PieChart(props.checkedState);
     }
