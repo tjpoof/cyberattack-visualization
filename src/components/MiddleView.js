@@ -121,7 +121,7 @@ export const MiddleView = () => {
                                         <div className="start-range">
                                             <label htmlFor="start-range" id="date-label">End Date Range:</label>
                                             <DatePicker
-                                                selected={startDate}
+                                                selected={endDate}
                                                 onChange={(date) => setEndDate(date)}
                                                 dateFormat="MM/yyyy"
                                                 showMonthYearPicker
