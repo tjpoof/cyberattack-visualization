@@ -41,7 +41,7 @@ export const MiddleView = () => {
     const handleGenerateReport = () => {
         // maybe bring user to a new page(?) and show all graphs in a print-ready format
 
-        const newReport = (checkedState) => {
+        const newReport = (checkedState, startDate, endDate) => {
             const today = new Date();
             const dateString = today.toLocaleString();
 
@@ -49,13 +49,17 @@ export const MiddleView = () => {
                 'button',
                 {
                     className: "btn btn-secondary",
-                    onClick: () => setCheckedState(checkedState)
+                    onClick: () => {
+                        setCheckedState(checkedState);
+                        setStartDate(startDate);
+                        setEndDate(endDate);
+                    }
                 },
 
                 `Generated Report: ${dateString}`
             )
         };
-        addToStack(newReport(checkedState));
+        addToStack(newReport(checkedState, startDate, endDate));
 
 
         setReportLabel('Report Saved!');
