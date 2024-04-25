@@ -5,7 +5,7 @@
 }
 
 .bodyPage {
-    background-color: #141526;
+    background-color: #131425;
     height: 100%;
 }
 
@@ -433,12 +433,24 @@ img.grid-image {
     position: absolute;
     top: 100%;
     left: 0;
-    background-color: #791515;
+    background-color: #191b33;;
     border: 1px solid #ccc;
     padding: 10px;
     z-index: 1;
 }
 
+.help-icon {
+    margin-bottom: 1.5rem;
+}
+
+h3 {
+    margin-left: .5rem;
+}
+
 .hover-help:hover .help-info {
     display: block;
+    width: 10rem;
+    margin-left: 2rem;
+    top: 0;
+    border-radius: 15%;
 }

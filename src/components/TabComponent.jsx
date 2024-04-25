@@ -1,5 +1,6 @@
 import { React, useEffect, useRef } from 'react';
 import data from '../data/AttackData.json';
+import * as Icon from 'react-bootstrap-icons';
 
 export function FormGroup({checkedState, setCheckedState, handleOnChange}) {
 
@@ -7,9 +8,10 @@ export function FormGroup({checkedState, setCheckedState, handleOnChange}) {
 return (
     <div className="form-group">
         <div className="industry-div">
-            <h3> Industries <span className="bi bi-question-circle"></span> </h3>
-            <div class="hover-help">
-                <div class="help-info">This is the help information</div>
+            <h3> Industries   </h3>
+            <div className="hover-help" >
+            <Icon.QuestionCircle className="help-icon"/>
+                <div className="help-info">Select one of the industries below to see data on them in the select period.</div>
             </div>
         </div>
         <div className="first-6-forms">
