@@ -173,7 +173,16 @@ h2 {
     padding-top: .5em;
 }
 
-
+div .container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding-left: 5rem;
+    padding-right: 5rem;
+    padding-top: 1rem;
+    border: #0b0c1b;
+}
 
 
 
@@ -181,54 +190,37 @@ h2 {
 @media (min-width: 1500px) {
     .middle-view {
         position: relative;
-        display: flex;
-        justify-content: center;
-        align-items: center;
         background-color: rgba(25, 25, 49, .3);
-        height: 150vh;
-        margin-top: 1rem;
-        margin-left: 10em;
-        margin-right: 10em;
+        height: 130vh;
+        margin-top: 4.4rem;
+        margin-left: 10rem;
+        margin-right: 10rem;
         box-shadow: 10px 10px #121221;
-        overflow: visible;
         width: auto;
     }
 
-    div.nav-tabs {
-        margin-top: -.5rem; /*-- Fixed top white bar --*/
-    }
-
     div .container {
-        position: relative;
-        justify-content: center;
-        top: 10rem;
         margin: auto;
     }
 
 }
 @media (max-width: 1499px){
     .middle-view {
-        display: flex;
-        flex: auto;
-        align-content: center;
-        height: 150vh;
+        position: relative;
+        height: 130vh;
         width: auto;
     }
 
     div .container {
         position: relative;
-        justify-content: center;
-        top: 10rem;
         margin: auto;
+        padding-top: 5rem;
     }
 }
 
 @media (max-width: 1300px){
     .middle-view {
-        display: flex;
-        flex: auto;
-        align-content: center;
-        height: 140vh;
+        height: 130vh;
         width: auto;
         align-content: start;
     }
@@ -262,16 +254,7 @@ h2 {
     table-layout: auto; 
 }
 
-div .container {
-    position: relative;
-    height: 100%;
-    width: 80%;
-    
-    margin-left: 5rem;
-    margin-right: 5rem;
-    margin-top: -5rem;
-    border: #0b0c1b;
-}
+
 
 
 
