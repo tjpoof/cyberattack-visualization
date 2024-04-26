@@ -249,7 +249,7 @@ div .container {
 
 @media (min-width: 600px){
     .middle-view {
-        height: 170vh;
+        height: 220vh;
         width: auto;
     }
 }
