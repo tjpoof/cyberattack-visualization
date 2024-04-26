@@ -20,7 +20,7 @@ export const MiddleView = () => {
     );
     const [reportLabel, setReportLabel] = useState('Generate Report');
     const [startDate, setStartDate] = useState(new Date('January 1, 2014'));
-    const [endDate, setEndDate] = useState(new Date('January 1, 2023'));
+    const [endDate, setEndDate] = useState(new Date('December 31, 2022'));
 
     const handleOnChange = (checkboxId) => {
         const updatedCheckedState = checkedState.map((item, index) =>
@@ -71,7 +71,7 @@ export const MiddleView = () => {
     const handleReset = () => {
         setCheckedState(new Array(12).fill(false));
         setStartDate(new Date('January 1, 2014'));
-        setEndDate(new Date('January 1, 2023'));
+        setEndDate(new Date('December 31, 2022'));
     };
 
     const handleSelectAll = () => {
