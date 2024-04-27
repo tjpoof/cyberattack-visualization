@@ -2,7 +2,7 @@ import React from 'react';
 import { Route, Routes } from 'react-router-dom';
 import { HomePage } from './HomePage.js';
 import { AboutUs } from './AboutUs.js';
-import { NavTab } from '../NavTabs.jsx';
+import { NavTab } from './NavTabs.jsx';
 
 
 export function App(props) {
