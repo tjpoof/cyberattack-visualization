@@ -9,7 +9,7 @@ import { FormGroup } from './TabComponent.jsx';
 import { GraphsComponent } from './GraphsComponent';
 import { HeatMapComponent } from './HeatMapComponent';
 import { addToStack } from './HeaderNav';
-import { NavTab } from '../NavTabs';
+import { NavTab } from './NavTabs.jsx'
 
 export const MiddleView = () => {
     const [activeTab, setActiveTab] = useState('nav-graphs');
