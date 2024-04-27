@@ -15,6 +15,7 @@ export function App(props) {
                 <Route path="heatmap" element={<NavTab activeTab="nav-heatmap"/>} />
                 <Route path="rawdata" element={<NavTab activeTab="nav-raw-data"/>} />
             </Route>
+            <Route path="*" element={<AboutUs />}/>
 
         </Routes>
     )
