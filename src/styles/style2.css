@@ -244,14 +244,14 @@ div .container {
 
 @media (max-width: 600px){
     .middle-view {
-        height: 180vh;
+        height: 100vh;
         width: auto;
     }
 }
 
 @media (min-width: 600px){
     .middle-view {
-        height: 130vh;
+        height: 115vh;
         width: auto;
     }
 }
@@ -397,6 +397,11 @@ img.grid-image {
 .form-group{
     display: flex;
     flex-direction: column;
+    column-count: 2;
+}
+
+.checkBoxes{
+    display: flex;
 }
 
 .industry-div{
