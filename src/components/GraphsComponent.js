@@ -182,6 +182,10 @@ export function GraphsComponent(props) {
         case 'line':
             return LineGraph(props.checkedState, props.startDate, props.endDate);
         case 'pie': 
-            return PieChart(props.checkedState, props.startDate, props.endDate);
+            return (
+                <div className="pie-chart">
+                {PieChart(props.checkedState, props.startDate, props.endDate)}
+                </div>
+            );
     }
 }

@@ -193,7 +193,7 @@ div .container {
     .middle-view {
         position: relative;
         background-color: rgba(25, 25, 49, .3);
-        height: 130vh;
+        height: 100vh;
         margin-top: 4.4rem;
         margin-left: 10rem;
         margin-right: 10rem;
@@ -450,4 +450,11 @@ h3 {
 .center-select{
     flex: auto;
     align-content: center;
+}
+
+.pie-chart {
+    align-content: center;
+    width: 50%;
+    margin: auto;
+    
 }
