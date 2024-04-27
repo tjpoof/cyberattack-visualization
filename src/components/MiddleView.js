@@ -120,6 +120,7 @@ export const MiddleView = () => {
                                                 className="form-control"
                                                 id="start-range"
                                             />
+                                            
 
                                         </div>
                                         <div className="start-range">
