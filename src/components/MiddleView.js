@@ -5,6 +5,7 @@ import DatePicker from 'react-datepicker';
 import "react-datepicker/dist/react-datepicker.css";
 import GeoChart from "./GeoChart.jsx";
 import data from "../data/GeoChart.world.geo.json";
+import attackData from "../data/AttackData.json";
 import { useState } from 'react';
 import { TableComponent } from './TableComponent';
 import { FormGroup } from './TabComponent.jsx';
@@ -172,7 +173,7 @@ export const MiddleView = () => {
                     <div className={`tab-pane fade ${activeTab === 'nav-heatmap' ? 'show active' : ''}`} id="nav-heatmap" role="tabpanel">
                         <h2>World Wide Heatmap</h2>
 
-                        <GeoChart data={data} property={property}/>
+                        <GeoChart data={data} property={property} attackData={attackData}/>
                     </div>
 
                     <div className={`tab-pane fade ${activeTab === 'nav-raw-data' ? 'show active' : ''}`} id="nav-raw-data" role="tabpanel">

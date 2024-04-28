@@ -1,26 +1,37 @@
 import React, { useRef, useEffect, useState } from "react";
 import { select, geoPath, geoMercator, min, max, scaleLinear } from "d3";
-import useResizeObserver from "./ReizeObserver";
+import useResizeObserver from "./useResizeObserver";
 
 /**
  * Component that renders a map of Germany.
  */
 
-function GeoChart({ data, property }) {
+function GeoChart({ data, attackData }) {
   const svgRef = useRef();
   const wrapperRef = useRef();
   const dimensions = useResizeObserver(wrapperRef);
   const [selectedCountry, setSelectedCountry] = useState(null);
 
+  // Create an object to store the count of attacks per country
+  const attackCounts = {};
+
+  // Iterate through the attack data and count the attacks for each country
+  attackData.forEach(attack => {
+    const country = attack.country;
+    attackCounts[country] = (attackCounts[country] || 0) + 1;
+  });
+
+  // Get the maximum number of attacks
+  const maxAttacks = max(Object.values(attackCounts));
+
+  // Create a color scale based on the number of attacks
+  const colorScale = scaleLinear()
+    .domain([1, maxAttacks])
+    .range(["#ccc", "blue"]);
+
   // will be called initially and on every data change
   useEffect(() => {
     const svg = select(svgRef.current);
-
-    const minProp = min(data.features, feature => feature.properties[property]);
-    const maxProp = max(data.features, feature => feature.properties[property]);
-    const colorScale = scaleLinear()
-      .domain([minProp, maxProp])
-      .range(["#ccc", "red"]);
 
     // use resized dimensions
     // but fall back to getBoundingClientRect, if no dimensions yet.
@@ -46,7 +57,12 @@ function GeoChart({ data, property }) {
       })
       .attr("class", "country")
       .transition()
-      .attr("fill", feature => colorScale(feature.properties[property]))
+      .attr("fill", feature => {
+        const country = feature.properties.formal_en;
+        const attacks = attackCounts[country] || 0;
+        console.log(country, attacks);
+        return colorScale(attacks);
+      })
       .attr("d", feature => pathGenerator(feature));
 
     // render text
@@ -60,11 +76,12 @@ function GeoChart({ data, property }) {
           feature &&
           feature.properties.name +
             ": " +
-            feature.properties[property].toLocaleString()
+            (attackCounts[feature.properties.formal_en] || 0).toLocaleString() +
+            " attacks"
       )
       .attr("x", 10)
       .attr("y", 25);
-  }, [data, dimensions, property, selectedCountry]);
+  }, [data, dimensions, attackCounts, selectedCountry]);
 
   return (
     <div ref={wrapperRef} style={{ marginBottom: "2rem" }}>
