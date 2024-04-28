@@ -183,6 +183,7 @@ div .container {
     padding-left: 5rem;
     padding-right: 5rem;
     padding-top: 1rem;
+    padding-bottom: 1rem;
     border: #0b0c1b;
 }
 
@@ -193,7 +194,6 @@ div .container {
     .middle-view {
         position: relative;
         background-color: rgba(25, 25, 49, .3);
-        height: 100vh;
         margin-top: 4.4rem;
         margin-left: 10rem;
         margin-right: 10rem;
@@ -209,7 +209,6 @@ div .container {
 @media (max-width: 1499px){
     .middle-view {
         position: relative;
-        height: 130vh;
         width: auto;
     }
 
@@ -217,12 +216,12 @@ div .container {
         position: relative;
         margin: auto;
         padding-top: 5rem;
+       
     }
 }
 
 @media (max-width: 1300px){
     .middle-view {
-        height: 130vh;
         width: auto;
         align-content: start;
     }
@@ -244,14 +243,12 @@ div .container {
 
 @media (max-width: 600px){
     .middle-view {
-        height: 100vh;
         width: auto;
     }
 }
 
 @media (min-width: 600px){
     .middle-view {
-        height: 115vh;
         width: auto;
     }
 }
@@ -263,10 +260,11 @@ div .container {
     table-layout: auto; 
 }
 
-svg {
+#nav-heatmap svg {
     display: block;
     width: 100%;
-    height: 300px;
+    height: 40em;
+
   }
   
   svg .country:hover {
@@ -422,8 +420,14 @@ img.grid-image {
 
 .hover-help {
     padding: 10px;
+    margin-bottom: 1rem;
     position: relative;
     float:right;
+    height: 10px;
+}
+
+.hover-help svg{
+    margin-bottom: .7rem;
 }
 
 .last-6-forms{
@@ -444,10 +448,6 @@ img.grid-image {
     border: 1px solid #ccc;
     padding: 10px;
     z-index: 1;
-}
-
-.help-icon {
-    margin-bottom: 1.5rem;
 }
 
 h3 {
@@ -472,4 +472,10 @@ h3 {
     width: 50%;
     margin: auto;
     
+}
+
+footer {
+    padding-top:.5rem;
+    height: 2rem;
+    color: lightblue;
 }

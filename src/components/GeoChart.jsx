@@ -26,7 +26,7 @@ function GeoChart({ data, attackData }) {
 
   // Create a color scale based on the number of attacks
   const colorScale = scaleLinear()
-    .domain([1, maxAttacks])
+    .domain([0, maxAttacks])
     .range(["#ccc", "blue"]);
 
   // will be called initially and on every data change
@@ -74,7 +74,7 @@ function GeoChart({ data, attackData }) {
       .text(
         feature =>
           feature &&
-          feature.properties.name +
+          feature.properties.formal_en +
             ": " +
             (attackCounts[feature.properties.formal_en] || 0).toLocaleString() +
             " attacks"

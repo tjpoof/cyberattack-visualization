@@ -9,6 +9,9 @@ export function HomePage() {
             <HeaderNav />
             <MiddleView />
             <Scripts />
+            <footer>
+        <small>Cyberattack Data Analytics by TJ Harrison, James Donlon, Sean Diep </small>
+      </footer>
         </body>
     );
 };
