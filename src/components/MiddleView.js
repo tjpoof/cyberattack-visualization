@@ -171,7 +171,7 @@ export const MiddleView = () => {
                     </div>
 
                     <div className={`tab-pane fade ${activeTab === 'nav-heatmap' ? 'show active' : ''}`} id="nav-heatmap" role="tabpanel">
-                        <h2>World Wide Heatmap</h2>
+                        <h2>Cyberattack Map</h2>
 
                         <GeoChart data={data} property={property} attackData={attackData}/>
                     </div>
