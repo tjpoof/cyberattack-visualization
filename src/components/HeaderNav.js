@@ -6,6 +6,8 @@ import Divider from '@mui/material/Divider';
 
 let reportButtons = [];
 
+
+
 export function addToStack(newReport) {
   // add a button to stack, storing the checkedState inside
   reportButtons.push(newReport);
@@ -13,17 +15,38 @@ export function addToStack(newReport) {
 
 export const HeaderNav = () => {
   const [show, setShow] = useState(false);
-  const handleClose = () => setShow(false);
+  const handleClose = () => {
+    setShow(false);
+    setReportButtonsArr([...reportButtons]);
+  }
   const handleShow = () => setShow(true);
+
+  const [reportButtonsArr, setReportButtonsArr] = useState(reportButtons);
+
+  function handleSortingChange(e) {
+    if (e.target.value === 'ascending') {
+      setReportButtonsArr([...reportButtons]);
+    } else if (e.target.value === 'descending') {
+      const reversedButtons = [...reportButtons].reverse();
+      setReportButtonsArr(reversedButtons);
+    }
+    
+  }
+
+  function handleUpdateButton(e) {
+    e.preventDefault();
+    setReportButtonsArr(reportButtons);
+  }
+
 
   return (
     <header>
       <nav className="navbar navbar-dark bg-dark fixed-top">
         <div className="container-fluid">
-            <a className="navbar-brand" href="/">
-            <img width="45" alt="" class="d-inline-block align-middle mr-2 argo"/>
+          <a className="navbar-brand" href="/">
+            <img width="45" alt="" class="d-inline-block align-middle mr-2 argo" />
             <span class="font-weight-bold">About Us</span>
-            </a>
+          </a>
 
           <btn className="navbar-toggler" id="top-level-navbar" type="button" onClick={handleShow} data-bs-toggle="offcanvas"
             data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-labelledby="top-level-navbar">
@@ -38,21 +61,21 @@ export const HeaderNav = () => {
                 aria-label="Close"></closeButton>
             </Offcanvas.Header>
             <Offcanvas.Body className="offcanvas-body">
-              <form className="d-flex mt-3" role="search">
-                <input className="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-                <select className="form-select me-2" type="sort-order" placeholder="Sort" aria-label="Sort">
+              <form className="d-flex mt-3" role="search" onSubmit={handleUpdateButton}>
+                
+                <select className="form-select me-2" type="sort-order" placeholder="Sort" aria-label="Sort" onChange={handleSortingChange}>
                   <option value="">Sort</option>
-                  <option value="new -> old ">Date: Descending</option>
-                  <option value="old -> new">Date: Ascending</option>
+                  <option value="descending">Date: Descending</option>
+                  <option value="ascending">Date: Ascending</option>
                 </select>
-                <button className="btn btn-success" type="submit">Search</button>
+                <button className="btn btn-success" type="submit">Update</button>
               </form>
 
-              <Stack 
+              <Stack
                 spacing={1}
                 divider={<Divider orientation="horizontal" flexItem />}
               >
-                {reportButtons}
+                {reportButtonsArr}
               </Stack>
 
             </Offcanvas.Body>
