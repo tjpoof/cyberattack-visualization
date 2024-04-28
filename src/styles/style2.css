@@ -479,3 +479,7 @@ footer {
     height: 2rem;
     color: lightblue;
 }
+
+text.label {
+    color: white;
+}

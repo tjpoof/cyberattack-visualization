@@ -80,7 +80,8 @@ function GeoChart({ data, attackData }) {
             " attacks"
       )
       .attr("x", 10)
-      .attr("y", 25);
+      .attr("y", 25)
+      .attr("fill", "lightblue");
   }, [data, dimensions, attackCounts, selectedCountry]);
 
   return (
