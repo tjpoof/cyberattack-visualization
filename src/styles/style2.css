@@ -263,7 +263,17 @@ div .container {
     table-layout: auto; 
 }
 
-
+svg {
+    display: block;
+    width: 100%;
+    height: 300px;
+  }
+  
+  svg .country:hover {
+    stroke: black;
+    stroke-width: 1px;
+    cursor: pointer;
+  }
 
 
 
