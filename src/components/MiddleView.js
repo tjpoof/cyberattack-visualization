@@ -3,11 +3,13 @@ import Dropdown from 'react-bootstrap/Dropdown';
 import DropdownButton from 'react-bootstrap/DropdownButton';
 import DatePicker from 'react-datepicker';
 import "react-datepicker/dist/react-datepicker.css";
+import GeoChart from "./GeoChart.jsx";
+import data from "../data/GeoChart.world.geo.json";
+import attackData from "../data/AttackData.json";
 import { useState } from 'react';
 import { TableComponent } from './TableComponent';
 import { FormGroup } from './TabComponent.jsx';
 import { GraphsComponent } from './GraphsComponent';
-import { HeatMapComponent } from './HeatMapComponent';
 import { addToStack } from './HeaderNav';
 import { NavTab } from './NavTabs.jsx'
 
@@ -21,6 +23,8 @@ export const MiddleView = () => {
     const [reportLabel, setReportLabel] = useState('Generate Report');
     const [startDate, setStartDate] = useState(new Date('January 1, 2014'));
     const [endDate, setEndDate] = useState(new Date('December 31, 2022'));
+    const [property, setProperty] = useState("pop_est");
+
 
     const handleOnChange = (checkboxId) => {
         const updatedCheckedState = checkedState.map((item, index) =>
@@ -167,9 +171,9 @@ export const MiddleView = () => {
                     </div>
 
                     <div className={`tab-pane fade ${activeTab === 'nav-heatmap' ? 'show active' : ''}`} id="nav-heatmap" role="tabpanel">
-                        <h2>World Wide Heatmap</h2>
+                        <h2>Cyberattack Map</h2>
 
-                        <HeatMapComponent />
+                        <GeoChart data={data} property={property} attackData={attackData}/>
                     </div>
 
                     <div className={`tab-pane fade ${activeTab === 'nav-raw-data' ? 'show active' : ''}`} id="nav-raw-data" role="tabpanel">
