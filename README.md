@@ -1,6 +1,6 @@
 # Cyber Attack Analysis Website
 
-This repository contains the source code and documentation for the Cyber Attack Analysis website, developed as a part of the CEN 4078 Secure Software Development class project at the University of West Florida (UWF).
+This repository contains the source code and documentation for the Cyber Attack Analysis website, developed as a class project at the University of West Florida (UWF).
 
 ## Table of Contents
 
